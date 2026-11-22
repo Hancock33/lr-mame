@@ -21033,6 +21033,12 @@ z22
 @source:heathzenith/z29.cpp
 z29
 
+@source:heathzenith/z39.cpp
+z39
+
+@source:heathzenith/z49.cpp
+z49
+
 @source:heathzenith/z100.cpp
 z100
 
@@ -21789,6 +21795,9 @@ fl7_500_gs07
 fl7_500_gs08
 fl7_500_gs09
 fl7_500_gs10
+fl7_500_gs11
+fl7_500_gs12
+fl7_500_gs13
 fl7_1000
 fl7_2000
 fl7_2k16
@@ -22189,6 +22198,7 @@ lhfy
 lhtb
 lhzb3in1
 lhzbgqb
+lhzbgqb104cn
 mghammer
 mjzhizun
 qhzb
@@ -44297,6 +44307,9 @@ fs3216
 @source:skeleton/ft68m.cpp
 ft68m
 
+@source:skeleton/futsala.cpp
+futsala
+
 @source:skeleton/galpro.cpp
 galpro
 
@@ -45443,6 +45456,7 @@ ikari3
 ikari3j
 ikari3k
 ikari3u
+ikari3ua
 ikari3w
 pow
 powa
