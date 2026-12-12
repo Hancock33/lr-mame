@@ -10,6 +10,7 @@
 #include "dsp16core.h"
 
 
+ALLOW_SAVE_TYPE(dsp16_device_base::cache);
 ALLOW_SAVE_TYPE(dsp16_device_base::phase);
 ALLOW_SAVE_TYPE(dsp16_device_base::flags);
 
@@ -19,13 +20,15 @@ ALLOW_SAVE_TYPE(dsp16_device_base::flags);
 
 void dsp16_device_base::core_state::register_save_items(device_t &host)
 {
+	host.save_item(NAME(cache_mode));
 	host.save_item(NAME(exec_phase));
 	host.save_item(NAME(int_enable));
 	host.save_item(NAME(exec_flags));
 	host.save_item(NAME(cache_ptr));
 	host.save_item(NAME(cache_limit));
 	host.save_item(NAME(cache_iterations));
-	host.save_item(NAME(cache));
+	host.save_item(NAME(loop_cache));
+	host.save_item(NAME(rom_data));
 
 	host.save_item(NAME(int_in));
 	host.save_item(NAME(iack_out));
@@ -60,5 +63,6 @@ void dsp16_device_base::core_state::register_save_items(device_t &host)
 	host.save_item(NAME(pio_pids_cnt));
 	host.save_item(NAME(pio_pods_cnt));
 
+	host.save_item(NAME(cache_pcbase));
 	host.save_item(NAME(st_pcbase));
 }

@@ -113,13 +113,15 @@ public:
 
 	// execution state
 	int         icount = 0;
+	cache       cache_mode = cache::NONE;
 	phase       exec_phase = phase::PURGE;
 	u32         int_enable[2] = { 0U, 0U };
 	flags       exec_flags = FLAGS_NONE;
 	u32         cache_ptr = 0U;
 	u32         cache_limit = 0U;
 	u32         cache_iterations = 0U;
-	u16         cache[16] = { 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U };
+	u16         loop_cache[16] = { 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U };
+	u16         rom_data = 0U;
 
 	// line states
 	u32         int_in = CLEAR_LINE;            // external interrupt request
@@ -161,6 +163,7 @@ public:
 	u32         pio_pods_cnt = 0U;
 
 	// fake registers for the debugger
+	u16         cache_pcbase = 0U;
 	u16         st_pcbase = 0U;
 
 	// callback parameter area
