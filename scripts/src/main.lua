@@ -164,8 +164,16 @@ else
 		targetextension ".html"
 end
 	-- BEGIN libretro overrides to MAME's GENie build
+	if _OPTIONS["LIBRETRO_STATIC"]=="1" then
+		configuration { }
+			kind "StaticLib"
+	end
 	configuration { "libretro*" }
-		kind "SharedLib"	
+		if _OPTIONS["LIBRETRO_STATIC"]=="1" then
+			kind "StaticLib"
+		else
+			kind "SharedLib"
+		end
 		targetsuffix "_libretro"
 		if _OPTIONS["targetos"]=="android" then
 			targetsuffix "_libretro_android"
@@ -190,6 +198,9 @@ end
 			}
 		elseif _OPTIONS["targetos"]=="osx" then
 			targetextension ".dylib"
+		elseif _OPTIONS["LIBRETRO_LIBOUNCE"]=="1" then
+			targetsuffix "_libretro_libounce"
+			targetextension ".elf"
 		else
 			targetsuffix "_libretro"
 		end
