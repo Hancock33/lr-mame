@@ -56548,23 +56548,23 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="dafuweng1" cloneof="dafuweng" supported="no">
+	<software name="dafuweng1" cloneof="dafuweng">
 		<description>Chāojí Dà Fùwēng - Super Rich (China, decrypted WXN)</description>
 		<year>199?</year>
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1004"/>
 		<info name="alt_title" value="超级大富翁"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- header says mapper 4, but it's wrong. this at least executes the correct program -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- header said mapper 4, but it's wrong. -->
 			<dataarea name="prg" size="1048576">
 				<rom name="chaoji da fu weng (wxn decrypted).prg" size="1048576" crc="49f22159" sha1="6ed9db38cb2633728b93d00ce00caa2a22675f6e" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -56657,16 +56657,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1006"/>
 		<info name="alt_title" value="梦幻之星Ⅳ (Phantasy Star IV)"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- Header says mapper 176 -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1006] meng huan zhi xing iv (c).prg" size="1048576" crc="416c07a1" sha1="237c2c026a10b3cebff96516fc67e4f446676d47" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -56864,8 +56864,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1018"/>
 		<info name="alt_title" value="神密金三角"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_h1" />
-			<feature name="pcb" value="WAIXING-H" /> <!-- Header says mapper 245 -->
+			<feature name="slot" value="waixing_h" />
+			<feature name="pcb" value="WAIXING-H" /> <!-- Header said mapper 245 -->
 			<dataarea name="prg" size="131072">
 				<rom name="[es-1018] shen mi jin san jiao (c).prg" size="131072" crc="2c3ad058" sha1="ff1f47a1c8565c834475f584b872c7faaff3634d" offset="00000" status="baddump" />
 			</dataarea>
@@ -56885,16 +56885,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1018"/>
 		<info name="alt_title" value="神密金三角"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_h1" />
-			<feature name="pcb" value="WAIXING-H" /> <!-- Header says mapper 245 -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- Header said mapper 245 -->
 			<dataarea name="prg" size="131072">
 				<rom name="[es-1018] shen mi jin san jiao (c)_fix.prg" size="131072" crc="f07c21e3" sha1="5df0c221d5e5e1cac2ef41097b930d16050333fe" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -56950,13 +56950,17 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1022"/>
 		<info name="alt_title" value="绝代英雄"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="jue dai ying xiong (ch).chr" size="262144" crc="bba8498f" sha1="d85a78e9c4a377d626a7a4a1b04a58825ec46572" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="jue dai ying xiong (ch).prg" size="262144" crc="c3db395a" sha1="536db846d5bc8e95b9d4059dc7af033f5b8bba6e" offset="00000" status="baddump" />
+			</dataarea>
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57161,21 +57165,22 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1042"/>
 		<info name="alt_title" value="争霸世纪"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_h" />
-			<feature name="pcb" value="WAIXING-H" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1042] zheng ba shiji (c) (wxn decrypted).chr" size="262144" crc="7dcfbcd3" sha1="e9317993a143c68ae33cd93e0fe6426fbeb68316" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="[es-1042] zheng ba shiji (c) (wxn decrypted).prg" size="262144" crc="d2204ec0" sha1="9d7ba28013eff283cd16aee4a05b97eef8c24425" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
 
+<!-- nes20db reports 8K of VRAM here, but NESdev is explicit about the board only using 2K -->
 	<software name="jafy">
 		<description>Jia A Fung Yun (China)</description>
 		<year>19??</year>
@@ -57183,7 +57188,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1045"/>
 		<info name="alt_title" value="甲A"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
+			<feature name="slot" value="waixing_a" />
 			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="jia a fung yun (ch).chr" size="262144" crc="38e14fa2" sha1="b45087973ba8c07018b855062882134d25e71f4f" offset="00000" status="baddump" />
@@ -57191,8 +57196,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<dataarea name="prg" size="524288">
 				<rom name="jia a fung yun (ch).prg" size="524288" crc="78fb3ed6" sha1="ec0a2baf8d20c6aa1c2928db28bbf5eebe0c6f96" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -57207,8 +57212,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1046"/>
 		<info name="alt_title" value="风云"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1046] fengyun (c).chr" size="262144" crc="f618a544" sha1="047547b137f334634e55b71a81bf9c62884ca243" offset="00000" status="baddump" />
 			</dataarea>
@@ -57217,9 +57222,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57231,8 +57236,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1046"/>
 		<info name="alt_title" value="风云"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1046] fengyun (c) (wxn decrypted).chr" size="262144" crc="e86c090c" sha1="10c0381980766d06b78b75ff5c19d02a17404e92" offset="00000" status="baddump" />
 			</dataarea>
@@ -57241,22 +57246,22 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
 
-	<software name="fengyun2" cloneof="fengyun">
+	<software name="fengyun2" cloneof="fengyun" supported="partial">
 		<description>FengYun - Traitor Legend (China, decrypted WXN, alt)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1046"/>
 		<info name="alt_title" value="风云"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="fengyun (c) (wxn decrypted).chr" size="262144" crc="e86c090c" sha1="10c0381980766d06b78b75ff5c19d02a17404e92" offset="00000" status="baddump" />
 			</dataarea>
@@ -57265,9 +57270,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57437,16 +57442,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1057"/>
 		<info name="alt_title" value="三国志雄霸天下"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="san guo zhi - xiong ba tian xia (china) (unl).prg" size="524288" crc="94782fbd" sha1="7235f3f8f0ca37b7c1ee6923a6da272c08e0c817" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57542,16 +57547,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1066"/>
 		<info name="alt_title" value="西楚霸王"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- Header says mapper 176, but shows gray screen, this PCB is not precise (glitches) but it's closer! -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1066] xi chu bawang (c).prg" size="1048576" crc="f9863adf" sha1="22f015e08159f7e5d5b3778ed2adea896ca7afb0" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57563,16 +57568,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1066"/>
 		<info name="alt_title" value="西楚霸王"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- Header says mapper 176, but shows gray screen, this PCB is not precise (glitches) but it's closer! -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1066] xi chu bawang (c) (wxn decrypted).prg" size="1048576" crc="f1d803f3" sha1="db92a34e6941d99b796fbe6c6c26f7d09c2bc2ee" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57580,22 +57585,22 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 <!-- ES-1067? Shen Guo Hui Zhang II Dai - Chinese translation of Fire Emblem: Ankoku Ryu to Hikari no Ken - same as firembc?? -->
 
 	<software name="babaoqiz" supported="no">
-		<description>Ba Bao Qi Zhu - Li Jian Ba Quan Zhuan (China)</description>
+		<description>Everquest - Ba Bao Qi Zhu - Li Jian Ba Quan Zhuan (China)</description>
 		<year>199?</year>
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1067"/>
 		<info name="alt_title" value="八宝奇珠 - 里见八犬传 (Everquest)"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" /> <!-- Header says mapper 74 -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- Header says mapper 74 -->
 			<dataarea name="prg" size="524288">
 				<rom name="[es-1067] ba bao qi zhu - li jian ba quan zhuan (ch).prg" size="524288" crc="5077cac1" sha1="4601df30c71848a8b4730a420906d00d2fde3ffd" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57628,8 +57633,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1071"/>
 		<info name="alt_title" value="三侠五义"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- Header says mapper 176, but shows gray screen, this PCB is not precise (glitched sprites) but it's closer! -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1071] san xia wu yi (c).prg" size="1048576" crc="b511c04b" sha1="e6ba3f9d8248a6c4d0f21647b7b1818064d701c1" offset="00000" status="baddump" />
 			</dataarea>
@@ -57649,8 +57654,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1071"/>
 		<info name="alt_title" value="三侠五义"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" /> <!-- Header says mapper 176, but shows gray screen, this PCB is not precise (glitched sprites) but it's closer! -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1071] san xia wu yi (c) (wxn decrypted).prg" size="1048576" crc="c768098b" sha1="fd3c0c3662d4e2fa3f8a8082b2a65e45c188a640" offset="00000" status="baddump" />
 			</dataarea>
@@ -57691,13 +57696,17 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1072"/>
 		<info name="alt_title" value="东周列国志"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1072] dongzhou lie guozhi (c).chr" size="262144" crc="520cb158" sha1="f4e212f605af9cfdeb940bc74bbcd0260b769907" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="[es-1072] dongzhou lie guozhi (c).prg" size="262144" crc="5c596937" sha1="15a0b191a3fc46f8eb50af93499e7026fd3307c4" offset="00000" status="baddump" />
+			</dataarea>
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57709,13 +57718,17 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1072"/>
 		<info name="alt_title" value="东周列国志"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" /> <!-- Header says mapper 4 but there are tons of unmapped read/writes -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1072] dongzhou lie guozhi (c) (wxn decrypted).chr" size="262144" crc="87d28eec" sha1="0ec8c927b7cf0845fd154f02906079270068d65d" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="[es-1072] dongzhou lie guozhi (c) (wxn decrypted).prg" size="262144" crc="b4797007" sha1="a9fc250344c88531ef89e7655dd2bfc6917c2b62" offset="00000" status="baddump" />
+			</dataarea>
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57842,7 +57855,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-<!-- This should be unimplemented mapper 558. nes20db also flags it as a bad dump (with graffiti?). Good dump available? -->
+<!-- This is flagged as a bad dump [dumper graffiti] in nes20db -->
 	<software name="sanguo2" cloneof="sango2ht" supported="no">
 		<description>Sānguózhì II - Zhōngwén (China, hacked)</description>
 		<year>19??</year>
@@ -57850,8 +57863,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1084"/>
 		<info name="alt_title" value="三国志Ⅱ中文"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="WAIXING-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="1048576">
 				<rom name="san guo zhi ii (199x)(waixing)(cn)[p].prg" size="1048576" crc="0b1e9726" sha1="130422bc8a79c306396e54eb770d1ec6918ebaaf" offset="00000" status="baddump" />
 			</dataarea>
@@ -57864,15 +57877,15 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="cwjhs" supported="no">  <!-- AKA Pet Evolve? -->
-		<description>Chong Wu Jin Hua Shi (China)</description>
+	<software name="cwjhs">
+		<description>Pet Evolve - Chong Wu Jin Hua Shi (China)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1085"/>
 		<info name="alt_title" value="宠物进化史"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="unknown" />
-			<feature name="pcb" value="UNKNOWN" />  <!-- unimplemented mapper 558 -->
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="WAIXING-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1085] chong wu jin hua shi (c).prg" size="1048576" crc="8b41d49c" sha1="db969702b2adeb77fa07e99bc1f14838c03f48aa" offset="00000" status="baddump" />
 			</dataarea>
@@ -57893,16 +57906,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1087"/>
 		<info name="alt_title" value="水浒神兽"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1087] shui hu shen shou (c).prg" size="1048576" crc="1923a8c5" sha1="91e51788e980a8ad5a8a829e270504c9571b72cf" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57914,16 +57927,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1088"/>
 		<info name="alt_title" value="口袋精灵.金"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1088] koudai jingling - jin (c) (wxn decrypted).prg" size="1048576" crc="85dd49b6" sha1="a8010b1ee3c5362f606a47604cc49e5d7eac9e46" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57936,8 +57949,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1090"/>
 		<info name="alt_title" value="口袋妖怪钻石 (Pokemon Diamond)"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="WAIXING-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="1048576">
 				<rom name="koudai yaoguai - zuanshi ban (unl) (waixing).prg" size="1048576" crc="e7aeb114" sha1="8770036f5520ce0960e068c3eb572cbc39e45d4f" offset="00000" status="baddump" />
 			</dataarea>
@@ -57957,15 +57970,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1091"/>
 		<info name="alt_title" value="富甲三国"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="1048576">
 				<rom name="[es-1091] fu jia san guo (c).prg" size="1048576" crc="913b95f7" sha1="5b1c9800bb1096911dcbefb595656509394c8fe9" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -57977,8 +57991,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1092"/>
 		<info name="alt_title" value="盟军赶死队 ?"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txc_commandos" />
-			<feature name="pcb" value="TXC-MXMDHTWO" />
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="TXC-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="524288">
 				<rom name="commandos (ch).prg" size="524288" crc="081caaff" sha1="ad350f001db2e3c640b2bd9107b86a8f29b68ac0" offset="00000" status="baddump" />
 			</dataarea>
@@ -58019,16 +58033,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1092"/>
 		<info name="alt_title" value="破釜沉舟"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="hengg_xhzs" />
-			<feature name="pcb" value="HENGGEDIANZI-XJZB" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="[es-1092] pofuchenzhou (c) (wxn decrypted).prg" size="524288" crc="977d22c3" sha1="2fa7c0e60634c12ef54d857bf7af45d4971066fe" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -58354,29 +58368,29 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1117"/>
 		<info name="alt_title" value="激斗圣战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="ji dou sheng zhan shi (es-1117) (c).prg" size="524288" crc="bff7c60c" sha1="6b2df23fb3c21742993a9d0fd1e6584d26657e7f" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
 
 	<software name="mengjzw">
-		<description>Meng Jing Zhi Wang (China)</description>
+		<description>Meng Jing Zhi Wang - Dream Master (China)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1118"/>
 		<info name="alt_title" value="梦境之王"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1118] meng jing zhi wang (c).chr" size="262144" crc="16cd2098" sha1="9795b83fb7d602299f5a60d9e59087e9583118f6" offset="00000" status="baddump" />
 			</dataarea>
@@ -58385,9 +58399,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -58399,8 +58413,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1125"/>
 		<info name="alt_title" value="鬼魅战记"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="unknown" />
-			<feature name="pcb" value="UNKNOWN" /> <!-- header says mapper 176, but it's wrong -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1125] gui mei zhan ji (c).chr" size="262144" crc="5a86b58f" sha1="e52f06ed0c253b8d3cba9aa020e25fd8b680947d" offset="00000" status="baddump" />
 			</dataarea>
@@ -58409,6 +58423,10 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
+			</dataarea>
 		</part>
 	</software>
 
@@ -58419,13 +58437,17 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1129? ES-1135?"/>
 		<info name="alt_title" value="龙魂"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" /> <!-- Header says mapper 4 but there are tons of unmapped accesses -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- Header said mapper 4 but there are tons of unmapped accesses -->
 			<dataarea name="prg" size="524288">
 				<rom name="[es-1129] long hun (c).prg" size="524288" crc="42161530" sha1="1fd6def284c1e4bc07e73782605363691570b4ca" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
+			</dataarea>
 		</part>
 	</software>
 
@@ -58435,8 +58457,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>Waixing</publisher>
 		<info name="serial" value="ES-1130"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" /> <!-- header says mapper 74, but it's wrong. the mapper is a variant of this (but glitchy sprites -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- header said mapper 74, but it's wrong. -->
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1130] long zhu z3 ren zao ren lie zhuan (c)_fix.chr" size="262144" crc="6df9f2cc" sha1="62e3c83ec5500a717c62deb4b31441a08052a3e3" offset="00000" status="baddump" />
 			</dataarea>
@@ -58445,9 +58467,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -58459,16 +58481,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1137"/>
 		<info name="alt_title" value="龙之谷"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" /> <!-- Header says mapper 4 but there are tons of unmapped accesses -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- Header said mapper 4 but there are tons of unmapped accesses -->
 			<dataarea name="prg" size="524288">
 				<rom name="[es-1137] long zhi gu (c).prg" size="524288" crc="e8eafbc1" sha1="1490ce73d716ae8b59506f8412651d9bc8ca1793" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -58503,8 +58525,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1144"/>
 		<info name="alt_title" value="七龙珠Z电光火石"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1144] qi long zhu z dian guang huo shi (c).chr" size="262144" crc="e9adf248" sha1="0e0aca2857218a8c50a7aae60b30381bd4f4c1d0" offset="00000" status="baddump" />
 			</dataarea>
@@ -58513,9 +58535,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -59005,7 +59027,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="kou dai bao shi - lan (ch).prg" size="2097152" crc="b41cf445" sha1="558d3e3667358329e45087d3c6335ee134e67bd5" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="b41cf445" sha1="558d3e3667358329e45087d3c6335ee134e67bd5" -->
+				<rom name="kou dai bao shi - lan (ch).prg" size="2097152" crc="b6f72a18" sha1="f649b6832dc937b52e5f825c8b6b5e1c1d8b5c9d" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -59027,7 +59050,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="kou dai bao shi - hong (ch).prg" size="2097152" crc="852bdb36" sha1="4a453b62995bcf0c8abb5b038ff0f6fe37c36ebb" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="852bdb36" sha1="4a453b62995bcf0c8abb5b038ff0f6fe37c36ebb" -->
+				<rom name="kou dai bao shi - hong (ch).prg" size="2097152" crc="a026ae52" sha1="2c344b0ca950276d0b8632cd8cfb16ec462737bd" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -59049,7 +59073,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="kou dai bao shi - jin (ch).prg" size="2097152" crc="7829c3a9" sha1="04461ba52364056dd1078c11eabc7d77468b633f" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="7829c3a9" sha1="04461ba52364056dd1078c11eabc7d77468b633f" -->
+				<rom name="kou dai bao shi - jin (ch).prg" size="2097152" crc="5108ab7f" sha1="f35fb15308f0b757dc7ee2063c50208f502a732c" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -59154,7 +59179,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 
 <!-- [NJ009] 口袋水晶 ~ Kou Dai Shou Jing (Pokémon Crystal) -->
 
-	<software name="kdzs" supported="no">
+	<software name="kdzs">
 		<description>Kou Dai Zuan Shi (China)</description>
 		<year>19??</year>
 		<publisher>Nanjing</publisher>
@@ -59165,7 +59190,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="kou dai zuan shi (nj010)(ch).prg" size="2097152" crc="a9c4712a" sha1="f5da161695014e086e5d19d7c0f52e3428c66be8" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="a9c4712a" sha1="f5da161695014e086e5d19d7c0f52e3428c66be8" -->
+				<rom name="kou dai zuan shi (nj010)(ch).prg" size="2097152" crc="a66756ad" sha1="d58c32a8245b26112901bb971b1378bb9b15fdb5" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -59430,8 +59456,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="NJ023"/>
 		<info name="alt_title" value="梁山英雄 (Liangshan Heroes)"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="nanjing" />
-			<feature name="pcb" value="UNL-NANJING" />
+			<feature name="slot" value="fs304" />
+			<feature name="pcb" value="UNL-FS304" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
 				<rom name="liang shan ying xiong (nj023) (ch).prg" size="2097152" crc="82f204ae" sha1="6fe7375f426a8f90514808ddec87baf15f151f35" offset="00000" status="baddump" />
@@ -59729,7 +59755,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="[nj040] san guo zhi lv bu zhuan (c).prg" size="2097152" crc="696d98e3" sha1="e8e147af40757b1dfb7d776b7908909cd8bfd9dc" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="696d98e3" sha1="e8e147af40757b1dfb7d776b7908909cd8bfd9dc" -->
+				<rom name="[nj040] san guo zhi lv bu zhuan (c).prg" size="2097152" crc="8c60cecf" sha1="806c860bc7871693b81d89f560d55ae0c6eb903d" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60398,7 +60425,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="2097152">
-				<rom name="naruto.prg" size="2097152" crc="5e66e6c4" sha1="58a154a3696ba27a6e70984ee5d9eeacd88e80ca" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="5e66e6c4" sha1="58a154a3696ba27a6e70984ee5d9eeacd88e80ca" -->
+				<rom name="naruto.prg" size="2097152" crc="d6cbb05d" sha1="344357c4514091a2ec6f46271827da4918de3e0a" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60441,7 +60469,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="[nj083] san guo zhi liu bei zhuan (c).prg" size="1048576" crc="c2b02b71" sha1="287ae8dc8aa3a4f82232ab3b19356fae70b00e39" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="c2b02b71" sha1="287ae8dc8aa3a4f82232ab3b19356fae70b00e39" -->
+				<rom name="[nj083] san guo zhi liu bei zhuan (c).prg" size="1048576" crc="3a613060" sha1="918830e61a127ffb99bbaacb60cb109709bf1fba" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60463,7 +60492,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="saint seiya (china) (unl).prg" size="1048576" crc="054444a0" sha1="d2e034b948291e03808e2544b865aceea89fd73e" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="054444a0" sha1="d2e034b948291e03808e2544b865aceea89fd73e" -->
+				<rom name="saint seiya (china) (unl).prg" size="1048576" crc="b35be92f" sha1="ff37f3d7ac067bdd2541d0daafe5ad5aa7cf48c6" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge-->
 			<dataarea name="vram" size="8192" />
@@ -60487,7 +60517,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="524288">
-				<rom name="[nj086] quan huang r-1 zui qiang ge dou wang (c).prg" size="524288" crc="4ce082f8" sha1="83ac9b8f277ee1342b98f438ec850ed2a3ccb8f8" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="4ce082f8" sha1="83ac9b8f277ee1342b98f438ec850ed2a3ccb8f8" -->
+				<rom name="[nj086] quan huang r-1 zui qiang ge dou wang (c).prg" size="524288" crc="bbab3a61" sha1="109778d7f656ea1d2c7c7b87848c07012989b6bd" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge-->
 			<dataarea name="vram" size="8192" />
@@ -60529,7 +60560,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="[nj088] chong wu gao da zhan ji (c).prg" size="1048576" crc="9ba518ba" sha1="b2960129366b126e01cae44bba401db7db4205b1" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="9ba518ba" sha1="b2960129366b126e01cae44bba401db7db4205b1" -->
+				<rom name="[nj088] chong wu gao da zhan ji (c).prg" size="1048576" crc="15e50ecd" sha1="cbcbf01353462275c29deec0b92e07188c61ab97" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60598,7 +60630,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="dragonball (chi) (unl).prg" size="1048576" crc="9de10a91" sha1="68711e149b067808c135f8b67d9ade1489b019af" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="9de10a91" sha1="68711e149b067808c135f8b67d9ade1489b019af" -->
+				<rom name="dragonball (chi) (unl).prg" size="1048576" crc="d7a4cba5" sha1="e34d9cb76e203e020668c0e7d6ef509e3cf66695" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60609,7 +60642,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="wuxiatd" supported="no">
+	<software name="wuxiatd">
 		<description>Wu Xia Tian Di (China)</description>
 		<year>19??</year>
 		<publisher>Nanjing</publisher>
@@ -60620,7 +60653,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="[nj096] wu xia tian di (c).prg" size="1048576" crc="57414fb6" sha1="872750e5dc53c86bd3bc99488479e8ce56e3c352" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="57414fb6" sha1="872750e5dc53c86bd3bc99488479e8ce56e3c352" -->
+				<rom name="[nj096] wu xia tian di (c).prg" size="1048576" crc="222a136a" sha1="d7c652ffbc52c85d2e163d99c3af8724f418aeb3" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60642,7 +60676,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="[nj097] mo shou shi jie e mo lie ren (c).prg" size="1048576" crc="eff96e8a" sha1="0f40d08e1d685f863b4e70b66780c2134d02209a" offset="00000" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="eff96e8a" sha1="0f40d08e1d685f863b4e70b66780c2134d02209a" -->
+				<rom name="[nj097] mo shou shi jie e mo lie ren (c).prg" size="1048576" crc="e08ab52e" sha1="549434cd768c1fe027af060dde6391d89a90e83d" offset="00000" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60664,7 +60699,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="nj098 zui zhong huan xiang iv guang yu an shui jing fen zheng (c).prg" size="1048576" crc="9d8aa034" sha1="a064257943c85fe1ed1084810a6f7a270921d0cc" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="9d8aa034" sha1="a064257943c85fe1ed1084810a6f7a270921d0cc" -->
+				<rom name="nj098 zui zhong huan xiang iv guang yu an shui jing fen zheng (c).prg" size="1048576" crc="6f94c5e5" sha1="1bf0cfb67bf4b0ea3a1a8d5d67f0258eaf1293d2" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60686,7 +60722,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<feature name="pcb" value="UNL-NANJING" />
 			<feature name="mirroring" value="vertical" />
 			<dataarea name="prg" size="1048576">
-				<rom name="orochi (nj099) (c).prg" size="1048576" crc="fc209609" sha1="2495daa7b0747443ad4cc9f9a5c35416dabe356c" offset="00000" status="baddump" />
+				<!-- OLDER DUMP HAD PRG CHUNKS IN WRONG ORDER crc="fc209609" sha1="2495daa7b0747443ad4cc9f9a5c35416dabe356c" -->
+				<rom name="orochi (nj099) (c).prg" size="1048576" crc="df27b96c" sha1="1b422359c90e6f9f6965930ae7c20d9283579a16" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
@@ -60988,17 +61025,18 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="G-0003"/>
 		<info name="alt_title" value="太空战士5"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="cy2000_3_ee" />
+			<feature name="pcb" value="UNL-YANCHENG-CY2000-3" />
 			<dataarea name="prg" size="524288">
 				<rom name="final fantasy v (unl).prg" size="524288" crc="56a0d271" sha1="d09ef8127c64cbe817b45df33c4d43e7b441e381" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 2k WRAM on cartridge (no battery, progresses go into EEPROM) -->
+			<dataarea name="wram" size="2048">
+				<rom value="0x00" size="2048" offset="0" loadflag="fill" />
 			</dataarea>
+			<!-- 93C66 EEPROM to save progress -->
 		</part>
 	</software>
 
@@ -61029,17 +61067,14 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>Union Bond</publisher>
 		<info name="serial" value="G-0005"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="nanjing" /> <!-- header actually says 164... -->
-			<feature name="pcb" value="UNL-NANJING" />
+			<feature name="slot" value="cy2000_3_ee" />
+			<feature name="pcb" value="UNL-YANCHENG-CY2000-3" />
 			<dataarea name="prg" size="524288">
 				<rom name="ying tao xiao wan zi (g-005) (ch).prg" size="524288" crc="8209ba79" sha1="fa56608d8dcf5a144dd1fc81282cd86fd51060fe" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
-			</dataarea>
+			<!-- 93C66 EEPROM to save progress -->
 		</part>
 	</software>
 
@@ -61071,22 +61106,19 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="G-0009"/>
 		<info name="alt_title" value="黑暗之蛊"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="cy2000_3_ee" />
+			<feature name="pcb" value="UNL-YANCHENG-CY2000-3" />
 			<dataarea name="prg" size="524288">
 				<rom name="darkseed (unl).prg" size="524288" crc="0878a7ee" sha1="ace42a9ea6154ca814a87ee32e8bd9570410f0d4" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
-			</dataarea>
+			<!-- 93C66 EEPROM to save progress -->
 		</part>
 	</software>
 
 	<software name="darkseeda" cloneof="darkseed">
-		<description>Darkseed (Asia, alt)</description>
+		<description>Darkseed (Asia, hacked to different PCB)</description>
 		<year>19??</year>
 		<publisher>Union Bond?</publisher>
 		<info name="serial" value="G-0009"/>
@@ -61623,8 +61655,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1103"/>
 		<info name="alt_title" value="哥伦布传"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="columbus - ougon no yoake (ch).chr" size="262144" crc="240229ca" sha1="4d7600397522ccd2064b11da4215256755a9424e" offset="00000" status="baddump" />
 			</dataarea>
@@ -61699,8 +61731,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<dataarea name="prg" size="524288">
 				<rom name="di 4 ci - ji qi ren dai zhan (ch).prg" size="524288" crc="8497b11f" sha1="171fe225bbd3460f09531a55e2354df2a61129e4" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -61734,8 +61766,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1096"/>
 		<info name="alt_title" value="七龙珠Z外传"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="qi long zhu z wai zhuan (ch).chr" size="262144" crc="f4eb7c3a" sha1="94d536c1f92784c1d5d74ce94dab1d010da8d696" offset="00000" status="baddump" />
 			</dataarea>
@@ -61744,9 +61776,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -61758,8 +61790,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1096?"/>
 		<info name="alt_title" value="七龙珠Z外传-赛亚人灭绝计划 ~ qī lóng zhū Z wàizhuàn-sài yǎ rén mièjué jìhuà"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="dragon ball z gaiden - saiya jin zetsumetsu keikaku (ch).chr" size="262144" crc="f4eb7c3a" sha1="94d536c1f92784c1d5d74ce94dab1d010da8d696" offset="00000" status="baddump" />
 			</dataarea>
@@ -61768,9 +61800,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -61782,8 +61814,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1094"/>
 		<info name="alt_title" value="激战弗利萨之孙悟饭"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="dragon ball z ii - gekishin freeza (ch).chr" size="262144" crc="6ebef5d1" sha1="c6828e0567283a40843c3f58eb3b2ac9d7b4a931" offset="00000" status="baddump" />
 			</dataarea>
@@ -61792,9 +61824,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -61806,8 +61838,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1094"/>
 		<info name="alt_title" value="激战弗利萨之孙悟饭"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1094] ji zhan fu li sa zhi sun wu fan (c).chr" size="262144" crc="46fec1fa" sha1="f40ef2c5cd6e29906b175b1d150ac214c32a50ff" offset="00000" status="baddump" />
 			</dataarea>
@@ -61816,9 +61848,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -61850,8 +61882,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1115"/>
 		<info name="alt_title" value="混沌世界"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" />    <!-- Probably wrong -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="[es-1115] hun dun shi jie (c).chr" size="262144" crc="9ff9d94a" sha1="93fe6ad401c53a7700ec7c739a429361c7175ca9" offset="00000" status="baddump" />
 			</dataarea>
@@ -61860,13 +61892,14 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
 
+<!-- nes20db mentions this version removes BWRAM banking, so 8KB is correct -->
 	<software name="hdsj" cloneof="chaoswld">
 		<description>Hun Dun Shi Jie (China)</description>
 		<year>2006</year>
@@ -61874,8 +61907,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1115"/>
 		<info name="alt_title" value="混沌世界"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_e" />
-			<feature name="pcb" value="WAIXING-E" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="chaos world (ch) [a1].chr" size="262144" crc="17a72650" sha1="360bdd0e228362327efc988d59e696d0b1b115b4" offset="00000" status="baddump" />
 			</dataarea>
@@ -61899,8 +61932,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-1115"/>
 		<info name="alt_title" value="混沌世界"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_e" />
-			<feature name="pcb" value="WAIXING-E" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="chaos world (ch).chr" size="262144" crc="17a72650" sha1="360bdd0e228362327efc988d59e696d0b1b115b4" offset="00000" status="baddump" />
 			</dataarea>
@@ -61909,9 +61942,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -61984,16 +62017,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="怪物制造者1"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_h" />
-			<feature name="pcb" value="WAIXING-H" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="monster maker - 7 tsu no hihou (j) (part 1) [zh][c] (waixing).prg" size="524288" crc="eabbb630" sha1="248f0132ab9cfefde11e381c16f38eb104d2dde8" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -62004,16 +62037,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="怪物制造者2"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_h" />
-			<feature name="pcb" value="WAIXING-H" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="monster maker - 7 tsu no hihou (j) (part 2) [zh][c] (waixing).prg" size="524288" crc="f1d40f5b" sha1="b7463cbb07a29e64e5025625507eff5738ce3f59" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -62024,8 +62057,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="三国志Ⅱ中文加强版"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_g" />
-			<feature name="pcb" value="WAIXING-G" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="san guo zhi 2 (ch).chr" size="262144" crc="3846520d" sha1="b403ff2a8df9f14e0361b035321d343cb16f3c87" offset="00000" status="baddump" />
 			</dataarea>
@@ -62034,9 +62067,9 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -62217,8 +62250,10 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<dataarea name="prg" size="524288">
 				<rom name="god slayer - haruka tenkuu no sonata (ch).prg" size="524288" crc="c856f188" sha1="316235d44b4fdd09acad6da5f7be3fe140d199c9" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 4k VRAM on cartridge -->
+			<dataarea name="vram" size="4096" />
+			<!-- 4k WRAM on cartridge -->
+			<dataarea name="wram" size="4096" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -62241,8 +62276,10 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<dataarea name="prg" size="524288">
 				<rom name="[es-1112] tian shen zhi jian (c).prg" size="524288" crc="cd8ff973" sha1="5ab3419d0885f50207efa179f6c0c2f289d814b3" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 4k VRAM on cartridge -->
+			<dataarea name="vram" size="4096" />
+			<!-- 4k WRAM on cartridge -->
+			<dataarea name="wram" size="4096" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -62250,7 +62287,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="tszya" cloneof="ctsuba2">
+	<software name="tszya" cloneof="ctsuba2" supported="partial">
 		<description>Tian Shi Zhi Yi (China, alt)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
@@ -62273,7 +62310,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="tszyb" cloneof="ctsuba2">
+	<software name="tszyb" cloneof="ctsuba2" supported="partial">
 		<description>Tian Shi Zhi Yi (China, alt 2)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
@@ -62316,7 +62353,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="tszy" cloneof="ctsuba2">
+	<software name="tszy" cloneof="ctsuba2" supported="partial">
 		<description>Tian Shi Zhi Yi (China)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
@@ -62340,7 +62377,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 	</software>
 
 <!-- These "Alt 4" dumps come from tszone_fc, so they can be probably trusted as unaltered dumps from real carts! -->
-	<software name="tszyd" cloneof="ctsuba2" supported="no">
+	<software name="tszyd" cloneof="ctsuba2" supported="partial">
 		<description>Tian Shi Zhi Yi (China, alt 4)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
@@ -62388,7 +62425,7 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		</part>
 	</software>
 
-	<software name="tszy2" cloneof="ctsuba2">
+	<software name="tszy2" cloneof="ctsuba2" supported="partial">
 		<description>Tian Shi Zhi Yi II (China)</description>
 		<year>19??</year>
 		<publisher>Waixing</publisher>
@@ -62611,16 +62648,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<info name="serial" value="ES-0122"/>
 		<info name="alt_title" value="亚特鲁战记"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />   <!-- marked as mapper 74, but it's not... -->
-			<feature name="pcb" value="NES-TLROM" />
+			<feature name="slot" value="waixing_fs005" />   <!-- header said as mapper 74 -->
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="prg" size="524288">
 				<rom name="[es-0122] ya te lu zhan ji (c).prg" size="524288" crc="7696573a" sha1="b88cc75517e9a5f73a26eda6c29de2dfd5a32536" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -62981,16 +63018,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a1].chr" size="262144" crc="dd000df8" sha1="ad58484866caefbbfe5f58a19e0d656b8963eef4" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a1].prg" size="524288" crc="bb6899df" sha1="83eab901663029e13c0351d8459752a8a5fa85fb" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63004,16 +63041,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a2].chr" size="262144" crc="869ca61f" sha1="adb04c1f8267ba7a04a5093bee348c2f18d0cf99" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a2].prg" size="524288" crc="bb6899df" sha1="83eab901663029e13c0351d8459752a8a5fa85fb" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63027,16 +63064,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a3].chr" size="262144" crc="ba2bf825" sha1="a35cac695bf9f5beaf50f45ec1534024697fadbd" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a3].prg" size="524288" crc="bb6899df" sha1="83eab901663029e13c0351d8459752a8a5fa85fb" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63050,16 +63087,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a4].chr" size="262144" crc="869ca61f" sha1="adb04c1f8267ba7a04a5093bee348c2f18d0cf99" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a4].prg" size="524288" crc="2015c50f" sha1="bbe9ade0f5ec240115e40a459a5b9db252bbd630" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63074,16 +63111,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a5].chr" size="262144" crc="5bd657a5" sha1="49133fe84205171e0eff3af3d403e7568c9ab851" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a5].prg" size="524288" crc="ad5a6ba0" sha1="d6beed11fd4863dc4e95eb1ff683e52bc5d3a012" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63097,16 +63134,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="机甲战士"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch) [a6].chr" size="262144" crc="869ca61f" sha1="adb04c1f8267ba7a04a5093bee348c2f18d0cf99" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch) [a6].prg" size="524288" crc="75fd29d3" sha1="449fe6ba3be25a623f55901f0c5e75f40cc071c7" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63120,16 +63157,16 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<publisher>XianFeng Katong</publisher>
 		<info name="alt_title" value="重装机兵"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (ch).chr" size="262144" crc="f29b2e0f" sha1="7df6d22143678794545beb944592cc8da7c77539" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (ch).prg" size="524288" crc="bb6899df" sha1="83eab901663029e13c0351d8459752a8a5fa85fb" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -63169,8 +63206,8 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 			<dataarea name="prg" size="262144">
 				<rom name="wei luo chuan qi (ch).prg" size="262144" crc="477a6940" sha1="10bdfec00b39d77d1ed89545df44426ba3ae2e29" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
@@ -65557,17 +65594,14 @@ preliminary proto for the PAL version, still running on NTSC systems) or the gfx
 		<year>19??</year>
 		<publisher>Mars</publisher>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="yc0309_ee" />
+			<feature name="pcb" value="YC-03-09" />
 			<dataarea name="prg" size="1048576">
 				<rom name="koudai jingling - pocket monster - shuijing (unl) (mars).prg" size="1048576" crc="228559a7" sha1="8b64515ad7838a6309a00a5e2c0861e6ed2c6d45" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
-			</dataarea>
+			<!-- 93C66 EEPROM to save progress -->
 		</part>
 	</software>
 
@@ -67308,8 +67342,8 @@ from the NEStopia source, hence they would require confirmation. -->
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="超级大战略 ~ Super Daisenryaku?"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a" />
-			<feature name="pcb" value="WAIXING-A" /> <!-- Header says mapper 4 but there glitches, this seems to work better (but not perfectly) -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" /> <!-- Header said mapper 4 but there glitches -->
 			<dataarea name="chr" size="262144">
 				<rom name="[waixing] chaoji da zhanlue (unl) (wxn decrypted).chr" size="262144" crc="bcb042fc" sha1="65977c35b7ff5c612aeaedd95bff919527c94e74" offset="00000" status="baddump" />
 			</dataarea>
@@ -67318,9 +67352,9 @@ from the NEStopia source, hence they would require confirmation. -->
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge, battery backed up -->
-			<dataarea name="bwram" size="8192">
-				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -67524,13 +67558,17 @@ from the NEStopia source, hence they would require confirmation. -->
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="数码暴龙4水晶版"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="WAIXING-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="1048576">
 				<rom name="digital dragon (ch).prg" size="1048576" crc="88cb68a7" sha1="08b88255f184fb005c5f16f7a9e6b2f99491f839" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
+			<!-- 8k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="8192">
+				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			</dataarea>
 		</part>
 	</software>
 
@@ -68315,15 +68353,17 @@ All musics were removed in this game.
 		<publisher>Waixing</publisher>
 		<info name="alt_title" value="口袋妖怪红"/>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_ffv" />
-			<feature name="pcb" value="WAIXING-FFV" />
+			<feature name="slot" value="yc0309" />
+			<feature name="pcb" value="WAIXING-YANCHENG" /> <!-- unknown exact PCB, compatible with YANCHENG Y-03-09 but BWRAM instead of EEPROM -->
 			<dataarea name="prg" size="1048576">
 				<rom name="pocket monsters red (ch).prg" size="1048576" crc="48244391" sha1="c7f98d75930395be4fdc61f191c815f868b8aa1b" offset="00000" status="baddump" />
 			</dataarea>
 			<!-- 8k VRAM on cartridge -->
 			<dataarea name="vram" size="8192" />
-			<!-- 8k WRAM on cartridge -->
-			<dataarea name="wram" size="8192" />
+			<!-- 8k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="8192">
+				<rom value="0x00" size="8192" offset="0" loadflag="fill" />
+			</dataarea>
 		</part>
 	</software>
 
@@ -69020,13 +69060,17 @@ All musics were removed in this game.
 		<year>19??</year>
 		<publisher>BenSheng</publisher>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" />
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="zhan guo wu shuang (ch) [f1].chr" size="262144" crc="e39b7289" sha1="957883d77e52996442285fb6cfb378a25f967b5c" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="zhan guo wu shuang (ch) [f1].prg" size="262144" crc="0dea016a" sha1="a32b38c4d6f444002e75785bc28248943d26fe26" offset="00000" status="baddump" />
+			</dataarea>
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -69036,13 +69080,17 @@ All musics were removed in this game.
 		<year>19??</year>
 		<publisher>BenSheng</publisher>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="txrom" />
-			<feature name="pcb" value="NES-TLROM" /> <!-- Wrong mapper/pcb? (maybe the fixed version has been hacked to work with mapper 4 -->
+			<feature name="slot" value="waixing_fs005" />
+			<feature name="pcb" value="WAIXING-FS005" />
 			<dataarea name="chr" size="262144">
 				<rom name="zhan guo wu shuang (ch).chr" size="262144" crc="e39b7289" sha1="957883d77e52996442285fb6cfb378a25f967b5c" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="262144">
 				<rom name="zhan guo wu shuang (ch).prg" size="262144" crc="ecd99e61" sha1="f1832276e2feba8dc726187ac17888db5df460e0" offset="00000" status="baddump" />
+			</dataarea>
+			<!-- 32k WRAM on cartridge, battery backed up -->
+			<dataarea name="bwram" size="32768">
+				<rom value="0x00" size="32768" offset="0" loadflag="fill" />
 			</dataarea>
 		</part>
 	</software>
@@ -78069,21 +78117,22 @@ be better to redump them properly. -->
 		</part>
 	</software>
 
+<!-- metal max clone?? -->
 	<software name="jijiazs">
 		<description>Ji Jia Zhan Shi (Asia, decrypted SmyNES)</description>
 		<year>19??</year>
 		<publisher>&lt;unknown&gt;</publisher>
 		<part name="cart" interface="nes_cart">
-			<feature name="slot" value="waixing_a1" />
-			<feature name="pcb" value="WAIXING-A-1" />
+			<feature name="slot" value="waixing_a" />
+			<feature name="pcb" value="WAIXING-A" />
 			<dataarea name="chr" size="262144">
 				<rom name="ji jia zhan shi (as) [decrypted].chr" size="262144" crc="194d0f79" sha1="879868d93636d49b886409b37d6ee053a7d2eb87" offset="00000" status="baddump" />
 			</dataarea>
 			<dataarea name="prg" size="524288">
 				<rom name="ji jia zhan shi (as) [decrypted].prg" size="524288" crc="bb6899df" sha1="83eab901663029e13c0351d8459752a8a5fa85fb" offset="00000" status="baddump" />
 			</dataarea>
-			<!-- 8k VRAM on cartridge -->
-			<dataarea name="vram" size="8192" />
+			<!-- 2k VRAM on cartridge -->
+			<dataarea name="vram" size="2048" />
 			<!-- 8k WRAM on cartridge, battery backed up -->
 			<dataarea name="bwram" size="8192">
 				<rom value="0x00" size="8192" offset="0" loadflag="fill" />

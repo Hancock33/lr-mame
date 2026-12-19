@@ -197,7 +197,7 @@ static const nes_mmc mmc_list[] =
 	// 161 Unused
 	{ 162, WAIXING_FS304 },  // not confirmed, but a lot of chinese releases use it like this...
 	{ 163, NANJING_BOARD },
-	{ 164, WAIXING_FFV },
+	{ 164, YANCHENG_CY2000_3_EE }, // NES 2.0 files without PRG-NVRAM: YANCHENG_CY2000_3 (see below)
 	{ 165, WAIXING_SH2 },
 	{ 166, SUBOR_TYPE1 },
 	{ 167, SUBOR_TYPE0 },
@@ -535,7 +535,7 @@ static const nes_mmc mmc_list[] =
 	{ 555, STD_EVENT2 },
 	// 556 JY-215 multicart
 	{ 557, UNL_LG25 },             // Moero TwinBee FDS conversion
-	// 558 some games on YC-03-09 board (related to mappers 162-164)
+	{ 558, YANCHENG_YC0309_EE },   // Yancheng YC-03-09 with EEPROM; similar Waixing boards with 8 KiB PRG-NVRAM are handled below
 	// 559...4095 Unused
 };
 
@@ -756,6 +756,16 @@ void nes_cart_slot_device::call_load_ines()
 		{
 			pcb_id = SOMARI_HUANG2; // Mapper 116 is used for 2 diff boards
 		}
+		// iNES Mapper 176: 8025 chipset, used for several boards
+		else if (mapper == 176)
+		{
+			if (submapper == 1)
+				pcb_id = BMC_FK23C;
+			else if (submapper == 2)
+				pcb_id = WAIXING_FS005;
+			else
+				logerror("Unimplemented NES 2.0 submapper: %d\n", submapper);
+		}
 		// iNES Mapper 185
 		else if (mapper == 185)
 		{
@@ -856,6 +866,18 @@ void nes_cart_slot_device::call_load_ines()
 				fseek(0x810, SEEK_SET);
 				prg_size = 0xb800;
 			}
+			break;
+
+		case YANCHENG_CY2000_3_EE:
+			// the 93C66 EEPROM is in the PRG-NVRAM field of NES 2.0 headers
+			if (ines20 && !battery_size)
+				m_pcb_id = YANCHENG_CY2000_3;
+			break;
+
+		case YANCHENG_YC0309_EE:
+			// the Waixing boards with similar design have 8 KiB of battery-backed WRAM instead of the EEPROM
+			if (ines20 && battery_size == 0x2000)
+				m_pcb_id = YANCHENG_YC0309;
 			break;
 
 		case STD_SXROM:
@@ -1289,6 +1311,16 @@ const char * nes_cart_slot_device::get_default_card_ines(get_default_card_softwa
 		{
 			pcb_id = SOMARI_HUANG2; // Mapper 116 is used for 2 diff boards
 		}
+		// iNES Mapper 176: 8025 chipset, used for several boards
+		else if (mapper == 176)
+		{
+			if (submapper == 1)
+				pcb_id = BMC_FK23C;
+			else if (submapper == 2)
+				pcb_id = WAIXING_FS005;
+			else
+				logerror("Unimplemented NES 2.0 submapper: %d\n", submapper);
+		}
 		// iNES Mapper 232
 		else if (mapper == 232 && submapper == 1)
 		{
@@ -1299,6 +1331,18 @@ const char * nes_cart_slot_device::get_default_card_ines(get_default_card_softwa
 	// solve mapper conflicts
 	switch (pcb_id)
 	{
+		case YANCHENG_CY2000_3_EE:
+			// the 93C66 EEPROM is in the PRG-NVRAM field of NES 2.0 headers
+			if (ines20 && !(ROM[10] & 0xf0))
+				pcb_id = YANCHENG_CY2000_3;
+			break;
+
+		case YANCHENG_YC0309_EE:
+			// the Waixing boards with similar design have 8 KiB of battery-backed WRAM instead of the EEPROM
+			if (ines20 && (ROM[10] & 0xf0) == 0x70)
+				pcb_id = YANCHENG_YC0309;
+			break;
+
 		case STD_NROM:
 			if (ROM[4] == 3)
 				pcb_id = STD_NROM368;
