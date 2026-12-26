@@ -32,24 +32,22 @@ DEFINE_DEVICE_TYPE(NES_WAIXING_B,     nes_waixing_b_device,     "nes_waixing_b",
 DEFINE_DEVICE_TYPE(NES_WAIXING_C,     nes_waixing_c_device,     "nes_waixing_c",     "NES Cart Waixing Type C PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_D,     nes_waixing_d_device,     "nes_waixing_d",     "NES Cart Waixing Type D PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_E,     nes_waixing_e_device,     "nes_waixing_e",     "NES Cart Waixing FS-303 PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_F,     nes_waixing_f_device,     "nes_waixing_f",     "NES Cart Waixing Type F PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_F1,    nes_waixing_f1_device,    "nes_waixing_f1",    "NES Cart Waixing Type F1 PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_G,     nes_waixing_g_device,     "nes_waixing_g",     "NES Cart Waixing Type G PCB")
+DEFINE_DEVICE_TYPE(NES_XIANFENG,      nes_xianfeng_device,      "nes_xianfeng",      "NES Cart Xiangfeng Cartoon PCB")
+DEFINE_DEVICE_TYPE(NES_WAIXING_FS309, nes_waixing_fs309_device, "nes_waixing_fs309", "NES Cart Waixing FS-309 PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_H,     nes_waixing_h_device,     "nes_waixing_h",     "NES Cart Waixing Type H PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_I,     nes_waixing_i_device,     "nes_waixing_i",     "NES Cart Waixing Type I PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_J,     nes_waixing_j_device,     "nes_waixing_j",     "NES Cart Waixing Type J PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_SH2,   nes_waixing_sh2_device,   "nes_waixing_sh2",   "NES Cart Waixing SH2 PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_SEC,   nes_waixing_sec_device,   "nes_waixing_sec",   "NES Cart Waixing Security Chip PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_SGZLZ, nes_waixing_sgzlz_device, "nes_waixing_sgzlz", "NES Cart Waixing San Guo Zhong Lie Zhuan PCB")
+DEFINE_DEVICE_TYPE(NES_WAIXING_T9552, nes_waixing_t9552_device, "nes_waixing_t9552", "NES Cart Waixing T9552 PCB")
+DEFINE_DEVICE_TYPE(NES_WAIXING_FS305, nes_waixing_fs305_device, "nes_waixing_fs305", "NES Cart Waixing FS-305 PCB")
 DEFINE_DEVICE_TYPE(NES_YANCHENG_CY2000_3,    nes_cy2000_3_device,    "nes_yancheng_cy2000_3",    "NES Cart Yancheng cy2000-3 PCB")
 DEFINE_DEVICE_TYPE(NES_YANCHENG_CY2000_3_EE, nes_cy2000_3_ee_device, "nes_yancheng_cy2000_3_ee", "NES Cart Yancheng cy2000-3 PCB with EEPROM")
 DEFINE_DEVICE_TYPE(NES_YANCHENG_YC0309,      nes_yc0309_device,      "nes_yancheng_yc0309",      "NES Cart Yancheng YC-03-09 compatible PCB (Waixing)")
 DEFINE_DEVICE_TYPE(NES_YANCHENG_YC0309_EE,   nes_yc0309_ee_device,   "nes_yancheng_yc0309_ee",   "NES Cart Yancheng YC-03-09 PCB with EEPROM")
-DEFINE_DEVICE_TYPE(NES_WAIXING_WXZS,  nes_waixing_wxzs_device,  "nes_waixing_wxzs",  "NES Cart Waixing Wai Xing Zhan Shi PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_DQ8,   nes_waixing_dq8_device,   "nes_waixing_dq8",   "NES Cart Waixing Dragon Quest VIII PCB")
-DEFINE_DEVICE_TYPE(NES_WAIXING_WXZS2, nes_waixing_wxzs2_device, "nes_waixing_wxzs2", "NES Cart Waixing Wai Xing Zhan Shi 2 PCB")
+DEFINE_DEVICE_TYPE(NES_WAIXING_FW01,  nes_waixing_fw01_device,  "nes_waixing_fw01",  "NES Cart Waixing FW-01 PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_FS304, nes_waixing_fs304_device, "nes_waixing_fs304", "NES Cart Waixing FS-304 PCB")
 DEFINE_DEVICE_TYPE(NES_WAIXING_FS005, nes_8025_fs005_device,    "nes_waixing_fs005", "NES Cart Waixing FS-005 PCB")
+DEFINE_DEVICE_TYPE(NES_8025_LP8002KB, nes_8025_lp8002kb_device, "nes_8025_lp8002kb", "NES Cart LP-8002KB / SFC-12B PCB (8025)")
+DEFINE_DEVICE_TYPE(NES_8025_FK23C,    nes_8025_fk23c_device,    "nes_8025_fk23c",    "NES Cart FK23C PCB (8025)")
+DEFINE_DEVICE_TYPE(NES_8025_HST162,   nes_8025_hst162_device,   "nes_8025_hst162",   "NES Cart HST-162 PCB (8025)")
 
 
 nes_waixing_a_device::nes_waixing_a_device(const machine_config &mconfig, device_type type, const char *tag, device_t *owner, uint32_t clock)
@@ -84,23 +82,13 @@ nes_waixing_e_device::nes_waixing_e_device(const machine_config &mconfig, const 
 {
 }
 
-nes_waixing_f_device::nes_waixing_f_device(const machine_config &mconfig, device_type type, const char *tag, device_t *owner, u32 clock)
-	: nes_txrom_device(mconfig, type, tag, owner, clock)
+nes_xianfeng_device::nes_xianfeng_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)
+	: nes_txrom_device(mconfig, NES_XIANFENG, tag, owner, clock)
 {
 }
 
-nes_waixing_f_device::nes_waixing_f_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)
-	: nes_waixing_f_device(mconfig, NES_WAIXING_F, tag, owner, clock)
-{
-}
-
-nes_waixing_f1_device::nes_waixing_f1_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)
-	: nes_waixing_f_device(mconfig, NES_WAIXING_F1, tag, owner, clock)
-{
-}
-
-nes_waixing_g_device::nes_waixing_g_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_waixing_a_device(mconfig, NES_WAIXING_G, tag, owner, clock)
+nes_waixing_fs309_device::nes_waixing_fs309_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)
+	: nes_txrom_device(mconfig, NES_WAIXING_FS309, tag, owner, clock)
 {
 }
 
@@ -114,28 +102,18 @@ nes_waixing_h_device::nes_waixing_h_device(const machine_config &mconfig, const 
 {
 }
 
-nes_waixing_i_device::nes_waixing_i_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_waixing_a_device(mconfig, NES_WAIXING_I, tag, owner, clock)
-{
-}
-
-nes_waixing_j_device::nes_waixing_j_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_waixing_a_device(mconfig, NES_WAIXING_J, tag, owner, clock)
-{
-}
-
 nes_waixing_sh2_device::nes_waixing_sh2_device(const machine_config &mconfig, const char *tag, device_t *owner, u32 clock)
 	: nes_txrom_device(mconfig, NES_WAIXING_SH2, tag, owner, clock)
 {
 }
 
-nes_waixing_sec_device::nes_waixing_sec_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_txrom_device(mconfig, NES_WAIXING_SEC, tag, owner, clock), m_reg(0)
+nes_waixing_t9552_device::nes_waixing_t9552_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_txrom_device(mconfig, NES_WAIXING_T9552, tag, owner, clock), m_reg(0)
 {
 }
 
-nes_waixing_sgzlz_device::nes_waixing_sgzlz_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_nrom_device(mconfig, NES_WAIXING_SGZLZ, tag, owner, clock), m_reg{ 0, 0, 0, 0 }
+nes_waixing_fs305_device::nes_waixing_fs305_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_nrom_device(mconfig, NES_WAIXING_FS305, tag, owner, clock), m_reg{ 0, 0, 0, 0 }
 {
 }
 
@@ -174,18 +152,8 @@ nes_yc0309_ee_device::nes_yc0309_ee_device(const machine_config &mconfig, const 
 {
 }
 
-nes_waixing_wxzs_device::nes_waixing_wxzs_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_nrom_device(mconfig, NES_WAIXING_WXZS, tag, owner, clock)
-{
-}
-
-nes_waixing_dq8_device::nes_waixing_dq8_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_nrom_device(mconfig, NES_WAIXING_DQ8, tag, owner, clock)
-{
-}
-
-nes_waixing_wxzs2_device::nes_waixing_wxzs2_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_nrom_device(mconfig, NES_WAIXING_WXZS2, tag, owner, clock)
+nes_waixing_fw01_device::nes_waixing_fw01_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_nrom_device(mconfig, NES_WAIXING_FW01, tag, owner, clock)
 {
 }
 
@@ -220,45 +188,8 @@ void nes_waixing_e_device::device_start()
 void nes_waixing_e_device::pcb_reset()
 {
 	// the GAL powers on with CHR-RAM at banks $28-$2B
-	select_chr_ram(0x82);
+	select_chr_ram(0x80);
 	nes_waixing_a_device::pcb_reset();
-}
-
-void nes_waixing_g_device::pcb_reset()
-{
-	mmc3_common_initialize(0xff, 0xff, 0);
-
-	std::fill(std::begin(mapper_ram), std::end(mapper_ram), 0x00);
-	m_mmc_prg_bank[0] = 0x00;
-	m_mmc_prg_bank[1] = 0x01;
-	m_mmc_prg_bank[2] = 0x3e;
-	m_mmc_prg_bank[3] = 0x3f;
-	m_mmc_vrom_bank[0] = 0x00;
-	m_mmc_vrom_bank[1] = 0x02;
-	m_mmc_vrom_bank[2] = 0x04;
-	m_mmc_vrom_bank[3] = 0x05;
-	m_mmc_vrom_bank[4] = 0x06;
-	m_mmc_vrom_bank[5] = 0x07;
-	m_mmc_vrom_bank[6] = 0x01;
-	m_mmc_vrom_bank[7] = 0x03;
-	set_prg(m_prg_base, m_prg_mask);
-	set_chr(m_chr_source, m_chr_base, m_chr_mask);
-}
-
-void nes_waixing_j_device::device_start()
-{
-	mmc3_start();
-	save_item(NAME(m_reg));
-}
-
-void nes_waixing_j_device::pcb_reset()
-{
-	m_reg[0] = 0x01;
-	m_reg[1] = 0x02;
-	m_reg[2] = 0x7e;
-	m_reg[3] = 0x7f;
-	mmc3_common_initialize(0xff, 0xff, 0);
-	set_prg(m_prg_base, m_prg_mask);
 }
 
 void nes_waixing_sh2_device::device_start()
@@ -274,30 +205,30 @@ void nes_waixing_sh2_device::pcb_reset()
 	set_nt_mirroring(PPU_MIRROR_VERT); // first Fire Emblem doesn't properly set mirroring like the other games do
 }
 
-void nes_waixing_sec_device::device_start()
+void nes_waixing_t9552_device::device_start()
 {
 	mmc3_start();
 	save_item(NAME(m_reg));
 }
 
-void nes_waixing_sec_device::pcb_reset()
+void nes_waixing_t9552_device::pcb_reset()
 {
 	m_reg = 0;
 	mmc3_common_initialize(0xff, 0xff, 0);
 }
 
-void nes_waixing_sgzlz_device::device_start()
+void nes_waixing_fs305_device::device_start()
 {
 	common_start();
 	save_item(NAME(m_reg));
 }
 
-void nes_waixing_sgzlz_device::pcb_reset()
+void nes_waixing_fs305_device::pcb_reset()
 {
-	prg32(0);
 	chr8(0, m_chr_source);
 
 	std::fill(std::begin(m_reg), std::end(m_reg), 0x00);
+	update_banks();
 }
 
 void nes_cy2000_3_device::device_start()
@@ -389,26 +320,6 @@ void nes_waixing_fs304_device::pcb_reset()
  -------------------------------------------------*/
 
 /* MIRROR_LOW and MIRROR_HIGH are swapped! */
-void nes_waixing_a_device::set_mirror(uint8_t nt)
-{
-	switch (nt)
-	{
-		case 0:
-		case 1:
-			set_nt_mirroring(nt ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
-			break;
-		case 2:
-			set_nt_mirroring(PPU_MIRROR_LOW);
-			break;
-		case 3:
-			set_nt_mirroring(PPU_MIRROR_HIGH);
-			break;
-		default:
-			LOG("Mapper set NT to invalid value %02x", nt);
-			break;
-	}
-}
-
 void nes_waixing_a_device::chr_cb(int start, int bank, int source)
 {
 	if ((bank == 8) || (bank == 9))
@@ -423,10 +334,6 @@ void nes_waixing_a_device::waixing_write(offs_t offset, uint8_t data)
 
 	switch (offset & 0x6001)
 	{
-		case 0x2000:
-			set_mirror(data);    //maybe data & 0x03?
-			break;
-
 		case 0x2001:
 			break;
 
@@ -473,8 +380,10 @@ void nes_waixing_a_device::write_l(offs_t offset, uint8_t data)
 
 void nes_waixing_b_device::chr_cb(int start, int bank, int source)
 {
-	int chr_src = BIT(bank, 7) ? CHRRAM : CHRROM;
-	chr1_x(start, bank, chr_src);
+	if (BIT(bank, 7))
+		chr1_x(start, chr_ram_bank(bank), CHRRAM);
+	else
+		chr1_x(start, bank, CHRROM);
 }
 
 /*-------------------------------------------------
@@ -495,8 +404,10 @@ void nes_waixing_b_device::chr_cb(int start, int bank, int source)
 
 void nes_waixing_c_device::chr_cb(int start, int bank, int source)
 {
-	int chr_src = ((bank == 0x08) || (bank == 0x09) || (bank == 0x0a) || (bank == 0x0b)) ? CHRRAM : CHRROM;
-	chr1_x(start, bank, chr_src);
+	if ((bank >= 0x08) && (bank <= 0x0b))
+		chr1_x(start, chr_ram_bank(bank), CHRRAM);
+	else
+		chr1_x(start, bank, CHRROM);
 }
 
 /*-------------------------------------------------
@@ -517,8 +428,10 @@ void nes_waixing_c_device::chr_cb(int start, int bank, int source)
 
 void nes_waixing_d_device::chr_cb(int start, int bank, int source)
 {
-	int chr_src = (bank < 0x02) ? CHRRAM : CHRROM;
-	chr1_x(start, bank, chr_src);
+	if (bank < 0x02)
+		chr1_x(start, chr_ram_bank(bank), CHRRAM);
+	else
+		chr1_x(start, bank, CHRROM);
 }
 
 /*-------------------------------------------------
@@ -531,7 +444,8 @@ void nes_waixing_d_device::chr_cb(int start, int bank, int source)
  $5000-$5FFF in addition to WRAM at $6000-$6FFF
 
  MMC3 clone with a GAL that maps 2 or 4 KiB of CHR-RAM in
- place of some CHR-ROM banks, selected by writing to CHR-ROM.
+ place of some CHR-ROM banks, selected by the number of the
+ CHR-ROM bank that the PPU writes to.
  The common Captain Tsubasa Vol. II dumps are hacked to use
  a fixed setting, and do not work.
 
@@ -552,18 +466,18 @@ void nes_waixing_e_device::chr_cb(int start, int bank, int source)
 }
 
 // the GAL decodes the value written to CHR-ROM
-void nes_waixing_e_device::select_chr_ram(uint8_t data)
+void nes_waixing_e_device::select_chr_ram(uint8_t bank)
 {
-	if (!BIT(data, 7))
+	if (!BIT(bank, 7))
 		return;
 
 	// ROM only: empty range
 	m_ram_start = 0xff;
 	m_ram_end = 0x00;
-	if (BIT(data, 4))
+	if (BIT(bank, 4))
 		return;
 
-	switch (data & 0xca)
+	switch (bank & 0xca)
 	{
 		case 0x80: m_ram_start = 0x28; m_ram_end = 0x2b; break;
 		case 0x82: m_ram_start = 0x00; m_ram_end = 0x03; break;
@@ -576,13 +490,22 @@ void nes_waixing_e_device::select_chr_ram(uint8_t data)
 	}
 }
 
+
+uint8_t nes_waixing_e_device::chr_bank(int slot) const
+{
+	int const reg = slot ^ ((m_latch & 0x80) >> 5);
+	uint8_t const bank = (reg < 4) ? ((m_mmc_vrom_bank[reg >> 1] & ~0x01) | (reg & 0x01)) : m_mmc_vrom_bank[reg - 2];
+	return m_chr_base | (bank & m_chr_mask);
+}
+
+// a write to a CHR-ROM bank selects the CHR-RAM banks from the number of that bank
 void nes_waixing_e_device::chr_w(offs_t offset, uint8_t data)
 {
 	if (m_chr_ram_page[BIT(offset, 10, 3)])
 		nes_waixing_a_device::chr_w(offset, data);
 	else
 	{
-		select_chr_ram(data);
+		select_chr_ram(chr_bank(BIT(offset, 10, 3)));
 		set_chr(m_chr_source, m_chr_base, m_chr_mask);
 	}
 }
@@ -610,25 +533,30 @@ void nes_waixing_e_device::write_l(offs_t offset, uint8_t data)
 
 /*-------------------------------------------------
 
- Waixing Board Type F, F1
+ Xiangfeng Cartoon board
 
- Games: Tenchi wo Kurau II translations (mapper 198),
- and (mapper 199) Chengjisihan, Tangmu Lixian Ji,
- Fengse Huanxiang, Datang Fengyun VI Dai
+ Games: Tunshi Tiandi - Sanguo Waizhuan (Xiangfeng Cartoon's
+ 1994 translation of Tenchi wo Kurau II)
 
- MMC3 clone with an extra 4K WRAM at 0x5000-0x5fff.
- Mapper 198 banks its 8K CHR RAM and 199 does not.
+ MMC3 clone with 8 KiB of CHR-RAM, 8 KiB of battery-backed
+ WRAM at $6000-$7FFF, and 4 KiB of non-backed WRAM at
+ $5000-$5FFF (wram in the software list). The 640 KiB of
+ PRG-ROM are in two chips: banks $00-$3F in the first
+ (512 KiB), banks $40-$4F in the second (128 KiB), which
+ also has the two fixed MMC3 banks, $4E and $4F.
 
- iNES: mappers 198, 199
+ iNES: mapper 198
 
  In MAME: Supported.
 
- TODO: Sort out G board games which were assigned
- to mapper 199 previously.
-
  -------------------------------------------------*/
 
-u8 nes_waixing_f_device::read_l(offs_t offset)
+void nes_xianfeng_device::prg_cb(int start, int bank)
+{
+	prg8_x(start, BIT(bank, 6) ? (0x40 | (bank & 0x0f)) : (bank & 0x3f));
+}
+
+u8 nes_xianfeng_device::read_l(offs_t offset)
 {
 	LOGMASKED(LOG_HIFREQ, "waixing_f read_l, offset: %04x\n", offset);
 
@@ -639,7 +567,7 @@ u8 nes_waixing_f_device::read_l(offs_t offset)
 	return get_open_bus();
 }
 
-void nes_waixing_f_device::write_l(offs_t offset, u8 data)
+void nes_xianfeng_device::write_l(offs_t offset, u8 data)
 {
 	LOGMASKED(LOG_HIFREQ, "waixing_f write_l, offset: %04x, data: %02x\n", offset, data);
 
@@ -648,80 +576,55 @@ void nes_waixing_f_device::write_l(offs_t offset, u8 data)
 		m_prgram[offset & 0x0fff & (m_prgram.size() - 1)] = data;
 }
 
-void nes_waixing_f1_device::set_chr(u8 chr, int chr_base, int chr_mask)
-{
-// ignore CHR banking as all F1 games use 8K unbanked CHR RAM
-}
-
 /*-------------------------------------------------
 
- Waixing Board Type G
+ Waixing FS-309 board
 
- Games: San Guo Zhi 2, Dragon Ball Z Gaiden (C), Dragon
- Ball Z II (C)
+ Games: Chengjisihan, Fengse Huanxiang / Tangmu Lixian Ji,
+ Tunshi Tiandi - Sanguo Waizhuan (1 MiB re-release),
+ Datang Fengyun VI Dai
 
- MMC3 clone, capable of switching all 4 PRG banks
+ TNROM-compatible MMC3 clone that supports more than 512 KiB
+ of PRG-ROM, with 8 KiB of unbanked CHR-RAM and 32 KiB of
+ battery-backed PRG-RAM, of which 12 KiB are mapped at
+ $5000-$7FFF.
 
- iNES: mapper 199
+ iNES: mappers 199, 223
 
  In MAME: Supported.
 
  -------------------------------------------------*/
 
-void nes_waixing_g_device::chr_cb(int start, int bank, int source)
+// the games do not set the CHR bank registers to a contiguous 8 KiB block
+void nes_waixing_fs309_device::set_chr(u8 chr, int chr_base, int chr_mask)
 {
-	int chr_src = (bank < 0x08) ? CHRRAM : CHRROM;
-	chr1_x(start, bank, chr_src);
 }
 
-void nes_waixing_g_device::set_chr(uint8_t chr, int chr_base, int chr_mask)
+// $5000-$7FFF is one contiguous 12 KiB window of the PRG-RAM
+u8 nes_waixing_fs309_device::read_l(offs_t offset)
 {
-	uint8_t chr_page = (m_latch & 0x80) >> 5;
+	offset += 0x100;
+	if (offset >= 0x1000)
+		return nes_txrom_device::read_m(offset - 0x1000);
 
-	chr_cb(chr_page ^ 0, chr_base | (m_mmc_vrom_bank[0] & chr_mask), chr);
-	chr_cb(chr_page ^ 1, chr_base | (m_mmc_vrom_bank[6] & chr_mask), chr);
-	chr_cb(chr_page ^ 2, chr_base | (m_mmc_vrom_bank[1] & chr_mask), chr);
-	chr_cb(chr_page ^ 3, chr_base | (m_mmc_vrom_bank[7] & chr_mask), chr);
-	chr_cb(chr_page ^ 4, chr_base | (m_mmc_vrom_bank[2] & chr_mask), chr);
-	chr_cb(chr_page ^ 5, chr_base | (m_mmc_vrom_bank[3] & chr_mask), chr);
-	chr_cb(chr_page ^ 6, chr_base | (m_mmc_vrom_bank[4] & chr_mask), chr);
-	chr_cb(chr_page ^ 7, chr_base | (m_mmc_vrom_bank[5] & chr_mask), chr);
+	return get_open_bus();
 }
 
-void nes_waixing_g_device::write_h(offs_t offset, uint8_t data)
+void nes_waixing_fs309_device::write_l(offs_t offset, u8 data)
 {
-	uint8_t cmd;
-	LOG("waixing_g write_h, offset: %04x, data: %02x\n", offset, data);
+	offset += 0x100;
+	if (offset >= 0x1000)
+		nes_txrom_device::write_m(offset - 0x1000, data);
+}
 
-	switch (offset & 0x6001)
-	{
-		case 0x0001:
-			cmd = m_latch & 0x0f;
-			switch (cmd)
-			{
-				case 0: case 1:
-				case 2: case 3: case 4: case 5:
-					m_mmc_vrom_bank[cmd] = data;
-					set_chr(m_chr_source, m_chr_base, m_chr_mask);
-					break;
-				case 6:
-				case 7:
-				case 8:
-				case 9:
-					m_mmc_prg_bank[cmd - 6] = data;
-					set_prg(m_prg_base, m_prg_mask);
-					break;
-				case 0x0a: case 0x0b:
-					m_mmc_vrom_bank[cmd - 4] = data;
-					set_chr(m_chr_source, m_chr_base, m_chr_mask);
-					break;
-			}
-			break;
+u8 nes_waixing_fs309_device::read_m(offs_t offset)
+{
+	return nes_txrom_device::read_m(offset + 0x1000);
+}
 
-		default:
-			waixing_write(offset, data);
-			break;
-	}
+void nes_waixing_fs309_device::write_m(offs_t offset, u8 data)
+{
+	nes_txrom_device::write_m(offset + 0x1000, data);
 }
 
 /*-------------------------------------------------
@@ -758,63 +661,6 @@ void nes_waixing_h_device::write_h(offs_t offset, uint8_t data)
 		m_prg_base = BIT(m_mmc_vrom_bank[BIT(m_latch, 7) ? 2 : 0], 1) << 6;
 		m_prg_mask = 0x3f;
 		set_prg(m_prg_base, m_prg_mask);
-	}
-}
-
-/*-------------------------------------------------
-
- Waixing Board Type J
-
- Games: Final Fantasy III (C)
-
- MMC3 clone.
-
- In MAME: Preliminary support.
-
- -------------------------------------------------*/
-
-void nes_waixing_j_device::set_prg( int prg_base, int prg_mask )
-{
-	uint8_t prg_flip = (m_latch & 0x40) ? 2 : 0;
-
-	prg_cb(0, m_reg[0 ^ prg_flip]);
-	prg_cb(1, m_reg[1]);
-	prg_cb(2, m_reg[2 ^ prg_flip]);
-	prg_cb(3, m_reg[3]);
-}
-
-void nes_waixing_j_device::write_h(offs_t offset, uint8_t data)
-{
-	uint8_t cmd;
-	LOG("waixing_f write_h, offset: %04x, data: %02x\n", offset, data);
-
-	switch (offset & 0x6001)
-	{
-		case 0x0001:
-			cmd = m_latch & 0x07;
-			switch (cmd)
-			{
-				case 0: case 1: // these do not need to be separated: we take care of them in set_chr!
-				case 2: case 3: case 4: case 5:
-					m_mmc_vrom_bank[cmd] = data;
-					set_chr(m_chr_source, m_chr_base, m_chr_mask);
-					break;
-				case 6:
-				case 7:
-				case 8:
-				case 9:
-					m_reg[cmd - 6] = data;
-					set_prg(m_prg_base, m_prg_mask);
-					break;
-			}
-			break;
-
-//      case 0x2001:
-//          break;
-
-		default:
-			waixing_write(offset, data);
-			break;
 	}
 }
 
@@ -860,43 +706,63 @@ u8 nes_waixing_sh2_device::chr_r(offs_t offset)
 
 /*-------------------------------------------------
 
- Waixing Board with Security Chip
+ Waixing boards with the T9552 chip
 
- Games: Duo Bao Xiao Ying Hao - Guang Ming yu An Hei Chuan Shuo,
- Myth Struggle, San Shi Liu Ji, Shui Hu Zhuan
+ Games: San Shi Liu Ji, Duo Bao Xiao Ying Hao - Guang Ming
+ yu An Hei Chuan Shuo, Shui Hu Zhuan, Feng Shen Bang (Myth
+ Struggle)
 
- MMC3 clone
+ MMC3 clone plus the T9552 chip, which scrambles the PRG and
+ CHR address lines with one of 4 PRG and 8 CHR patterns
+ selected by $5000. All known games write $02 there at boot,
+ which gives the real bank order of the ROMs. The banks are
+ expected in that order, as in mapper 4 submapper 5 files;
+ mapper 249 files store them as seen with $00 and are put
+ in order when loaded.
 
- iNES: mapper 249
+ iNES: mapper 249; NES 2.0: mapper 4 submapper 5
 
- In MAME: Partially Supported.
+ In MAME: Supported.
 
  -------------------------------------------------*/
 
-void nes_waixing_sec_device::prg_cb(int start, int bank)
+// PRG A14-A17 and CHR A12-A17 as scrambled by the pattern in $5000, with the banks in the real order (pattern 2)
+void nes_waixing_t9552_device::prg_cb(int start, int bank)
 {
-	if (m_reg)
-		bank = bitswap<8>(bank & 0x1f,7,6,5,2,1,3,4,0);
-
+	switch (m_reg & 0x03)
+	{
+		case 0: bank = (bank & ~0x1e) | bitswap<4>(bank, 1, 2, 4, 3) << 1; break;
+		case 1: bank = (bank & ~0x1e) | bitswap<4>(bank, 2, 1, 3, 4) << 1; break;
+		case 2: break;
+		case 3: bank = (bank & ~0x1e) | bitswap<4>(bank, 3, 4, 1, 2) << 1; break;
+	}
 	prg8_x(start, bank);
 }
 
-void nes_waixing_sec_device::chr_cb(int start, int bank, int source)
+void nes_waixing_t9552_device::chr_cb(int start, int bank, int source)
 {
-	if (m_reg)
-		bank = bitswap<8>(bank, 5,4,2,6,7,3,1,0);
-
+	switch (m_reg & 0x07)
+	{
+		case 0: bank = (bank & ~0xfc) | bitswap<6>(bank, 3, 4, 7, 6, 2, 5) << 2; break;
+		case 1: bank = (bank & ~0xfc) | bitswap<6>(bank, 6, 7, 2, 3, 5, 4) << 2; break;
+		case 2: break;
+		case 3: bank = (bank & ~0xfc) | bitswap<6>(bank, 5, 7, 3, 2, 4, 6) << 2; break;
+		case 4: bank = (bank & ~0xfc) | bitswap<6>(bank, 4, 2, 6, 7, 3, 5) << 2; break;
+		case 5: bank = (bank & ~0xfc) | bitswap<6>(bank, 3, 7, 6, 5, 2, 4) << 2; break;
+		case 6: bank = (bank & ~0xfc) | bitswap<6>(bank, 7, 2, 5, 4, 6, 3) << 2; break;
+		case 7: bank = (bank & ~0xfc) | bitswap<6>(bank, 4, 3, 7, 6, 5, 2) << 2; break;
+	}
 	chr1_x(start, bank, source);
 }
 
-void nes_waixing_sec_device::write_l(offs_t offset, uint8_t data)
+void nes_waixing_t9552_device::write_l(offs_t offset, uint8_t data)
 {
-	LOG("waixing_sec write_l, offset: %04x, data: %02x\n", offset, data);
-	offset += 0x100;
+	LOG("waixing_t9552 write_l, offset: %04x, data: %02x\n", offset, data);
 
-	if (offset == 0x1000)
+	offset += 0x100;
+	if (offset >= 0x1000)
 	{
-		m_reg = data & 0x02;
+		m_reg = data;
 		set_prg(m_prg_base, m_prg_mask);
 		set_chr(m_chr_source, m_chr_base, m_chr_mask);
 	}
@@ -904,72 +770,62 @@ void nes_waixing_sec_device::write_l(offs_t offset, uint8_t data)
 
 /*-------------------------------------------------
 
- Waixing San Guo Zhong Lie Zhuan Board
+ Waixing FS-305 board
 
- Games: Fan Kong Jing Ying, San Guo Zhong Lie Zhuan, Xing
- Ji Zheng Ba, Chong Wu Da Jia Zu Bu Luo Fen Zheng
+ Games: San Guo Zhong Lie Zhuan, Da Hang Hai VII, Chong Wu Da
+ Jia Zu (Waixing); Nanjing games on the compatible NJ0430
+ board; games from Jncota and Hengge Dianzi; GameStar and
+ Subor educational computers
+
+ Registers at $4800-$4803: $4800 selects the mirroring (bit 0)
+ and the PRG banking mode (bits 1-2: NROM-256/BNROM, UNROM,
+ NROM-128, UNROM with bit 0 of the fixed bank selectable),
+ $4801 gives PRG A16-A14 and $4802 PRG A17 and up. 
 
  iNES: mapper 178
 
- In MAME: Supported.
-
- Implementations wildly vary between emulators, but
- Cah4e3's implementation boots up both the games and
- the educational carts that assumedly use this board.
-
- TODO: Is this even correct compared to real hardware?
+ In MAME: Supported submapper 0.
 
  -------------------------------------------------*/
 
-void nes_waixing_sgzlz_device::write_l(offs_t offset, uint8_t data)
+void nes_waixing_fs305_device::update_banks()
 {
-	LOG("waixing_sgzlz write_l, offset: %04x, data: %02x\n", offset, data);
-	if (offset >= 0x700 && offset <= 0xEFF)
+	uint32_t const outer = m_reg[2] << 3;	// in 16 KiB banks
+	uint32_t const bank = outer | (m_reg[1] & 0x07);
+
+	switch (BIT(m_reg[0], 1, 2))
+	{
+		case 0: // NROM-256 / BNROM
+			prg32(bank >> 1);
+			break;
+
+		case 1: // UNROM
+			prg16_89ab(bank);
+			prg16_cdef(outer | 0x07);
+			break;
+
+		case 2: // NROM-128
+			prg16_89ab(bank);
+			prg16_cdef(bank);
+			break;
+
+		case 3: // UNROM with bit 0 of the fixed bank selectable
+			prg16_89ab(bank);
+			prg16_cdef(outer | 0x06 | BIT(m_reg[1], 0));
+			break;
+	}
+	set_nt_mirroring(BIT(m_reg[0], 0) ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
+}
+
+void nes_waixing_fs305_device::write_l(offs_t offset, uint8_t data)
+{
+	LOG("waixing_fs305 write_l, offset: %04x, data: %02x\n", offset, data);
+
+	offset += 0x100;
+	if ((offset & 0x0800) == 0x0800 && offset < 0x1000)
 	{
 		m_reg[offset & 0x03] = data;
-		const uint8_t hbank = m_reg[1] & 0x7;
-		const uint8_t lbank = m_reg[2];
-		const uint8_t bank = (lbank << 3) | hbank;
-
-		// NESDev docs do it like this:
-		// case 0x700:
-		//  set_nt_mirroring(data ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
-		// case 0x701:
-		//  reg1 = (value >> 1);
-		//  bank = reg1 + (reg2 << 2);
-		//  prg32(bank);
-		//  break;
-		// case 0x702:
-		//  reg2 = value;
-		//  break;
-
-		if (BIT(m_reg[0], 1))
-		{
-			// UNROM-ish mode
-			prg16_89ab(bank);
-			if (BIT(m_reg[0], 3))
-			{
-				prg16_cdef((lbank << 3) | 6 | BIT(m_reg[1], 0));
-			}
-			else
-			{
-				prg16_cdef((lbank << 3) | 7);
-			}
-		}
-		else
-		{   // NROM mode
-			if (BIT(m_reg[0], 3))
-			{
-				prg16_89ab(bank);
-				prg16_cdef(bank);
-			}
-			else
-			{
-				prg32(bank >> 1);
-			}
-		}
-
-		set_nt_mirroring(BIT(m_reg[0], 0) ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
+		update_banks();
 	}
 }
 
@@ -1144,45 +1000,11 @@ uint8_t nes_yc0309_ee_device::read_l(offs_t offset)
 
 /*-------------------------------------------------
 
- Waixing Zhan Shi Board
-
- Games: Wai Xing Zhan Shi
-
- Simple mapper: writes to 0x8000-0xffff sets prg32 banks to
- (offset>>3)&f. written data&3 sets the mirroring (with
- switched high/low compared to the standard one).
-
- A crc check is required to support Dragon Quest VIII (which
- uses a slightly different board)
-
- iNES: mapper 242
-
- In MAME: Supported.
-
- -------------------------------------------------*/
-
-void nes_waixing_wxzs_device::write_h(offs_t offset, uint8_t data)
-{
-	LOG("waixing_zs write_h, offset: %04x, data: %02x\n", offset, data);
-
-	prg32(offset >> 3);
-
-	switch (data & 0x03)
-	{
-		case 0: set_nt_mirroring(PPU_MIRROR_VERT); break;
-		case 1: set_nt_mirroring(PPU_MIRROR_HORZ); break;
-		case 2: set_nt_mirroring(PPU_MIRROR_LOW); break;
-		case 3: set_nt_mirroring(PPU_MIRROR_HIGH); break;
-	}
-}
-
-/*-------------------------------------------------
-
  8025 chipset boards
 
  -------------------------------------------------*/
 
-nes_8025_device::nes_8025_device(const machine_config &mconfig, device_type type, const char *tag, device_t *owner, uint32_t clock, int mmc3_prg_bits)
+nes_8025_device::nes_8025_device(const machine_config &mconfig, device_type type, const char *tag, device_t *owner, uint32_t clock, int mmc3_prg_bits, bool ext_mode, uint8_t reg_mask)
 	: nes_txrom_device(mconfig, type, tag, owner, clock)
 	, m_mode(0)
 	, m_prg_outer(0)
@@ -1190,12 +1012,14 @@ nes_8025_device::nes_8025_device(const machine_config &mconfig, device_type type
 	, m_ext(0)
 	, m_unrom_latch(0)
 	, m_mmc3_prg_bits(mmc3_prg_bits)
+	, m_ext_mode(ext_mode)
+	, m_reg_mask(reg_mask)
 	, m_pad(0)
 {
 }
 
 nes_8025_fs005_device::nes_8025_fs005_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
-	: nes_8025_device(mconfig, NES_WAIXING_FS005, tag, owner, clock, 6)
+	: nes_8025_device(mconfig, NES_WAIXING_FS005, tag, owner, clock, 6, true, 0x03)
 	, m_ram_cfg(0)
 {
 }
@@ -1213,6 +1037,7 @@ void nes_8025_device::device_start()
 
 void nes_8025_device::pcb_reset()
 {
+	m_pad = solder_pad() & 0x07;
 	m_mode = m_prg_outer = m_chr_outer = m_ext = m_unrom_latch = 0;
 	mmc3_common_initialize(0xff, 0xff, 0);
 
@@ -1259,7 +1084,7 @@ void nes_8025_device::update_banks()
 void nes_8025_device::set_prg(int prg_base, int prg_mask)
 {
 	uint32_t const high = prg_high();
-	uint32_t const outer = m_prg_outer << 1;    // in 8 KiB banks
+	uint32_t const outer = prg_outer() << 1;    // in 8 KiB banks
 	bool const flip = BIT(m_latch, 6);
 
 	if (BIT(m_ext, 1))
@@ -1276,10 +1101,12 @@ void nes_8025_device::set_prg(int prg_base, int prg_mask)
 	{
 		case 0: case 1: case 2: case 6: case 7:
 		{
+			// modes 6-7 are undocumented: Meng Huan Xian Jing (Hengge) sets mode 7 and needs the whole PRG-ROM as in mode 0
+			int const mode = m_mode & 0x07;
 			uint32_t mask = 0x0f;
-			if (!(m_mode & 0x07))
+			if (mode == 0 || mode >= 6)
 				mask = (m_mmc3_prg_bits == 8) ? 0xff : 0x3f;
-			else if ((m_mode & 0x07) == 1)
+			else if (mode == 1)
 				mask = 0x1f;
 			uint32_t const base = high | (outer & ~mask);
 			prg8_89(base | ((flip ? 0xfe : m_mmc_prg_bank[0]) & mask));
@@ -1290,30 +1117,31 @@ void nes_8025_device::set_prg(int prg_base, int prg_mask)
 		}
 
 		case 3: // NROM-128
-			prg16_89ab((high >> 1) | m_prg_outer);
-			prg16_cdef((high >> 1) | m_prg_outer);
+			prg16_89ab((high >> 1) | prg_outer());
+			prg16_cdef((high >> 1) | prg_outer());
 			break;
 
 		case 4: // NROM-256
-			prg32((high >> 2) | (m_prg_outer >> 1));
+			prg32((high >> 2) | (prg_outer() >> 1));
 			break;
 
 		case 5: // UNROM
-			prg16_89ab((high >> 1) | (m_prg_outer & ~0x07) | (m_unrom_latch & 0x07));
-			prg16_cdef((high >> 1) | (m_prg_outer & ~0x07) | 0x07);
+			prg16_89ab((high >> 1) | (prg_outer() & ~0x07) | (m_unrom_latch & 0x07));
+			prg16_cdef((high >> 1) | (prg_outer() & ~0x07) | 0x07);
 			break;
 	}
 }
 
 void nes_8025_device::set_chr(uint8_t chr, int chr_base, int chr_mask)
 {
-	uint32_t const outer = chr_outer() << 3;    // in 1K banks
+	uint32_t const outer = chr_outer() << 3 | chr_high();    // in 1K banks
 
 	if (BIT(m_mode, 6))
 	{
 		// NROM CHR mode: CHR A10-A12 from the PPU
+		uint32_t const bank = nrom_chr_bank() << 3;
 		for (int i = 0; i < 8; i++)
-			chr1_x(i, outer | i, chr_source(outer | i));
+			chr1_x(i, bank | i, chr_source(bank | i));
 		return;
 	}
 
@@ -1355,12 +1183,13 @@ void nes_8025_device::write_l(offs_t offset, uint8_t data)
 	if (offset < 0x1000 || !BIT(offset, 4 + m_pad) || !regs_enabled())
 		return;
 
-	switch (offset & 0x03)
+	switch (offset & m_reg_mask)
 	{
 		case 0: m_mode = data; break;
 		case 1: m_prg_outer = data; break;
 		case 2: m_chr_outer = data; break;
-		case 3: m_ext = data; break;
+		case 3: if (m_ext_mode) m_ext = data; break;
+		default: write_extra(offset & m_reg_mask, data); break;
 	}
 	update_banks();
 }
@@ -1497,82 +1326,199 @@ void nes_8025_fs005_device::write_h(offs_t offset, uint8_t data)
 
 /*-------------------------------------------------
 
- Waixing Dragon Quest VIII Board
+ 8025 chipset multicart boards
 
- Games: Dragon Quest VIII
+ The solder pad that selects which address bit enables the
+ outer bank registers is a jumper: setting 0 works with any
+ ROM image, some multicarts only show their menu with others.
 
- Simple mapper: writes to 0x8000-0xffff sets prg32 banks to
- (offset>>3)&f.
+ -------------------------------------------------*/
 
- iNES: mapper 242
+INPUT_PORTS_START( 8025_pad )
+	PORT_START("JUMPER")
+	PORT_CONFNAME( 0x07, 0x00, "Solder pad" )
+	PORT_CONFSETTING(    0x00, "0 ($5013)" )
+	PORT_CONFSETTING(    0x01, "1 ($5023)" )
+	PORT_CONFSETTING(    0x02, "2 ($5043)" )
+	PORT_CONFSETTING(    0x03, "3 ($5083)" )
+	PORT_CONFSETTING(    0x04, "4 ($5103)" )
+	PORT_CONFSETTING(    0x05, "5 ($5203)" )
+	PORT_CONFSETTING(    0x06, "6 ($5403)" )
+	PORT_CONFSETTING(    0x07, "7 ($5803)" )
+INPUT_PORTS_END
+
+ioport_constructor nes_8025_bmc_device::device_input_ports() const
+{
+	return INPUT_PORTS_NAME( 8025_pad );
+}
+
+nes_8025_bmc_device::nes_8025_bmc_device(const machine_config &mconfig, device_type type, const char *tag, device_t *owner, uint32_t clock, int mmc3_prg_bits, bool ext_mode, uint8_t reg_mask)
+	: nes_8025_device(mconfig, type, tag, owner, clock, mmc3_prg_bits, ext_mode, reg_mask)
+	, m_jumper(*this, "JUMPER")
+{
+}
+
+/*-------------------------------------------------
+
+ LP-8002KB / SFC-12B boards (8025 chipset, submapper 0)
+
+ Games: YH-xxx multicarts, Rockman 6-in-1
+
+ 6 MMC3 PRG bits, no extended MMC3 mode. The SFC-12B board
+ mounts both CHR-ROM and CHR-RAM, selected with $5xx0.5.
+
+ NES 2.0: mapper 176, submapper 0
 
  In MAME: Supported.
 
  -------------------------------------------------*/
 
-void nes_waixing_dq8_device::write_h(offs_t offset, uint8_t data)
+nes_8025_lp8002kb_device::nes_8025_lp8002kb_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_8025_bmc_device(mconfig, NES_8025_LP8002KB, tag, owner, clock, 6, false, 0x03)
 {
-	LOG("waixing_dq8 write_h, offset: %04x, data: %02x\n", offset, data);
-
-	prg32(offset >> 3);
 }
-
 
 /*-------------------------------------------------
 
- Waixing WXZS2 / PS2 board
+ FK23C boards (FK-xxx/BS-xxx, 8025 chipset, submapper 1)
 
- Games: Wai Xing Zhan Shi 2 (aka Phantasy Star 2),
- Bao Xiao Tien Guo, Bio Hazard, Pokemon Gold, Subor (R)
+ Games: FK-xxxx multicarts
 
- FIXME: This used to be mapper 15. NesDev research says the
- only two games found on board K-1029 (now in multigame.cpp)
- are the two Contra multicarts. All other Waixing games
- appear to be ROM hacks to work with mapper 15. Games on
- this device need to be reassigned to correct device and/or
- replaced with original dumps that match the original boards.
+ 8 MMC3 PRG bits (fixed banks $FE/$FF), extended MMC3 mode,
+ and a CNROM latch at $8000-$FFFF for the inner CHR bank in
+ NROM CHR mode when $5xx0.5 is clear (16 or 32 KiB outer CHR
+ bank, $5xx0.4).
+
+ NES 2.0: mapper 176, submapper 1
+
+ In MAME: Supported.
 
  -------------------------------------------------*/
 
-void nes_waixing_wxzs2_device::write_h(offs_t offset, uint8_t data)
+nes_8025_fk23c_device::nes_8025_fk23c_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_8025_bmc_device(mconfig, NES_8025_FK23C, tag, owner, clock, 8, true, 0x03)
+	, m_cnrom_latch(0)
 {
-	uint8_t flip = BIT(data, 7);
-	uint8_t helper = data << 1;
+}
 
-	LOG("waixing_wxzs2 write_h, offset: %04x, data: %02x\n", offset, data);
+void nes_8025_fk23c_device::device_start()
+{
+	nes_8025_bmc_device::device_start();
+	save_item(NAME(m_cnrom_latch));
+}
 
-	set_nt_mirroring(BIT(data, 6) ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
+void nes_8025_fk23c_device::pcb_reset()
+{
+	m_cnrom_latch = 0;
+	nes_8025_bmc_device::pcb_reset();
+}
 
-	switch (offset & 0x0fff)
+uint32_t nes_8025_fk23c_device::nrom_chr_bank() const
+{
+	if (!cnrom_mode())
+		return nes_8025_bmc_device::nrom_chr_bank();
+
+	uint8_t const mask = BIT(m_mode, 4) ? 0x01 : 0x03;
+	return (chr_outer() & ~mask) | (m_cnrom_latch & mask);
+}
+
+void nes_8025_fk23c_device::write_h(offs_t offset, uint8_t data)
+{
+	if (cnrom_mode())
 	{
-		case 0x000:
-			prg8_89((helper + 0) ^ flip);
-			prg8_ab((helper + 1) ^ flip);
-			prg8_cd((helper + 2) ^ flip);
-			prg8_ef((helper + 3) ^ flip);
-			break;
-		case 0x001:
-			helper |= flip;
-			prg8_89(helper);
-			prg8_ab(helper + 1);
-			prg8_cd(helper + 1);
-			prg8_ef(helper + 1);
-			break;
-		case 0x002:
-			helper |= flip;
-			prg8_89(helper);
-			prg8_ab(helper);
-			prg8_cd(helper);
-			prg8_ef(helper);
-			break;
-		case 0x003:
-			helper |= flip;
-			prg8_89(helper);
-			prg8_ab(helper + 1);
-			prg8_cd(helper);
-			prg8_ef(helper + 1);
-			break;
+		m_cnrom_latch = data;
+		set_chr(m_chr_source, m_chr_base, m_chr_mask);
 	}
+	nes_8025_bmc_device::write_h(offset, data);
+}
+
+/*-------------------------------------------------
+
+ HST-162 board (8025 chipset, submapper 5)
+
+ Games: Game 500-in-1
+
+ 6 MMC3 PRG bits; $5xx1 only gives PRG A18-A14, PRG A24-A19
+ come from $4800 (mask $F800).
+
+ NES 2.0: mapper 176, submapper 5
+
+ In MAME: Supported.
+
+ -------------------------------------------------*/
+
+nes_8025_hst162_device::nes_8025_hst162_device(const machine_config &mconfig, const char *tag, device_t *owner, uint32_t clock)
+	: nes_8025_bmc_device(mconfig, NES_8025_HST162, tag, owner, clock, 6, false, 0x03)
+	, m_prg_msb(0)
+{
+}
+
+void nes_8025_hst162_device::device_start()
+{
+	nes_8025_bmc_device::device_start();
+	save_item(NAME(m_prg_msb));
+}
+
+void nes_8025_hst162_device::pcb_reset()
+{
+	m_prg_msb = 0;
+	nes_8025_bmc_device::pcb_reset();
+}
+
+void nes_8025_hst162_device::write_l(offs_t offset, uint8_t data)
+{
+	if (((offset + 0x4100) & 0xf800) == 0x4800)
+	{
+		m_prg_msb = data & 0x3f;
+		update_banks();
+	}
+	else
+		nes_8025_bmc_device::write_l(offset, data);
+}
+
+/*-------------------------------------------------
+
+ Waixing FW-01 board
+
+ Games: Wai Xing Zhan Shi, Dragon Quest VIII, Jue Zhan Tai Ping
+ Yang (512K); Biohazard, Grandia, San Xia Wu Yi, Xiao Ao
+ Jiang Hu (1M)
+
+ Waixing variant of the address latch multicart boards, with
+ 8K of battery-backed WRAM and 8K of CHR-RAM, without the
+ UNROM-like modes: the 16K bank is either mirrored at $C000
+ or extended to 32K. CPU A8 drives PRG A19 on the 1M
+ version. Similar boards are used by Nanjing, Yancheng and
+ other Chinese RPG publishers.
+
+ iNES: mappers 242 and 227 (with battery)
+
+ In MAME: Supported.
+
+ -------------------------------------------------*/
+
+void nes_waixing_fw01_device::pcb_reset()
+{
+	prg16_89ab(0);
+	prg16_cdef(0);
+	chr8(0, m_chr_source);
+	set_nt_mirroring(PPU_MIRROR_VERT);
+}
+
+void nes_waixing_fw01_device::write_h(offs_t offset, uint8_t data)
+{
+	LOG("waixing_fw01 write_h, offset: %04x, data: %02x\n", offset, data);
+
+	// address latch: A8 PRG A19, A6-A2 PRG A18-A14, A1 mirroring, A0 32K bank
+	uint8_t const bank = BIT(offset, 8) << 5 | BIT(offset, 2, 5);
+	if (BIT(offset, 0))
+		prg32(bank >> 1);
+	else
+	{
+		prg16_89ab(bank);
+		prg16_cdef(bank);
+	}
+	set_nt_mirroring(BIT(offset, 1) ? PPU_MIRROR_HORZ : PPU_MIRROR_VERT);
 }
 
 /*-------------------------------------------------
