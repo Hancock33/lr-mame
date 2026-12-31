@@ -1708,6 +1708,8 @@ if BUSES["CBMIEC"] then
 		MAME_DIR .. "src/devices/bus/cbmiec/diag264_lb_iec.h",
 		MAME_DIR .. "src/devices/bus/cbmiec/dolphindos.cpp",
 		MAME_DIR .. "src/devices/bus/cbmiec/dolphindos.h",
+		MAME_DIR .. "src/devices/bus/cbmiec/elink.cpp",
+		MAME_DIR .. "src/devices/bus/cbmiec/elink.h",
 		MAME_DIR .. "src/devices/bus/cbmiec/fd2000.cpp",
 		MAME_DIR .. "src/devices/bus/cbmiec/fd2000.h",
 		MAME_DIR .. "src/devices/bus/cbmiec/interpod.cpp",
@@ -2057,6 +2059,21 @@ if BUSES["COMPIS_GRAPHICS"] then
 		MAME_DIR .. "src/devices/bus/compis/graphics.h",
 		MAME_DIR .. "src/devices/bus/compis/hrg.cpp",
 		MAME_DIR .. "src/devices/bus/compis/hrg.h",
+	}
+end
+
+
+---------------------------------------------------
+--
+--@src/devices/bus/compis/j5.h,BUSES["COMPIS_J5"] = true
+---------------------------------------------------
+
+if BUSES["COMPIS_J5"] then
+	files {
+		MAME_DIR .. "src/devices/bus/compis/esselte_key.cpp",
+		MAME_DIR .. "src/devices/bus/compis/esselte_key.h",
+		MAME_DIR .. "src/devices/bus/compis/j5.cpp",
+		MAME_DIR .. "src/devices/bus/compis/j5.h",
 	}
 end
 
@@ -2728,6 +2745,8 @@ if BUSES["HEATHZENITH_H8"] then
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/h8bus.h",
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_1.cpp",
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_1.h",
+		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_17.cpp",
+		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_17.h",
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_5.cpp",
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/h_8_5.h",
 		MAME_DIR .. "src/devices/bus/heathzenith/h8/ha_8_6.cpp",
@@ -2788,6 +2807,18 @@ if BUSES["HEATHZENITH_H89"] then
 		MAME_DIR .. "src/devices/bus/heathzenith/h89/z_89_11.h",
 		MAME_DIR .. "src/devices/bus/heathzenith/h89/z37_fdc.cpp",
 		MAME_DIR .. "src/devices/bus/heathzenith/h89/z37_fdc.h",
+	}
+end
+
+---------------------------------------------------
+--
+--@src/devices/bus/heathzenith/h8x_common/h17_fdc_base.h,BUSES["HEATHZENITH_H8X_COMMON"] = true
+---------------------------------------------------
+
+if BUSES["HEATHZENITH_H8X_COMMON"] then
+	files {
+		MAME_DIR .. "src/devices/bus/heathzenith/h8x_common/h17_fdc_base.cpp",
+		MAME_DIR .. "src/devices/bus/heathzenith/h8x_common/h17_fdc_base.h",
 	}
 end
 

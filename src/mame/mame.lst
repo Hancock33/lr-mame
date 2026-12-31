@@ -584,6 +584,7 @@ mpc60
 mpc60scsi
 
 @source:akai/mpc2000.cpp
+mpc2000
 mpc2000xl
 
 @source:akai/mpc3000.cpp
@@ -22489,6 +22490,7 @@ dafuwng3
 dahuangg
 hsheng2
 huahuas2
+huahuas2130fi
 huahuas2a
 huluw2
 jbell
@@ -22496,7 +22498,7 @@ jinhuang
 jinhuang2
 jinhulu2
 jinhulu2100gi
-jinhulu2101is
+jinhulu2100gia
 jinhulu2120gi
 sleyuan2
 spk100
@@ -22517,6 +22519,7 @@ spk305us
 spk306us
 xjinhuang
 zuanshiw
+zuanshiw101is
 
 @source:igt/drw80pkr.cpp
 drw80pkr
@@ -32589,11 +32592,6 @@ jaminator
 @source:misc/jokrwild.cpp
 jokrwild
 
-@source:misc/joystand.cpp
-joystand
-x180
-x180ii
-
 @source:misc/jubilee.cpp
 jubileep
 
@@ -34120,10 +34118,6 @@ xtom3d
 @source:misc/xyonix.cpp
 xyonix
 
-@source:misc/yuvomz80.cpp
-hexaprs
-hexaprsz
-
 @source:misc/z80ne.cpp
 z80ne
 z80net
@@ -34170,6 +34164,9 @@ sshota
 
 @source:modelracing/subhuntr.cpp
 subhuntr
+
+@source:monroe/oc8820.cpp
+oc8820
 
 @source:moog/memorymoog.cpp
 memorymoog
@@ -36118,6 +36115,7 @@ bancook
 bandggcn
 bandgpad
 bb6578
+cocacola
 cpatrolm
 dancmix3
 dgun806
@@ -36183,6 +36181,7 @@ sporzpp
 sporztn
 sudo6in1
 sudopptv
+taikee64
 timetp36
 timetp7
 tvmjfc
@@ -36239,8 +36238,11 @@ dgun2573
 dgun2573a
 dgunl3201
 dgunl3202
+dgunl3278
 fcpocket
 fingerd
+gswl
+gswlde
 k10_2l
 k10_5l
 lxpc
@@ -36278,6 +36280,7 @@ typo240
 500in1hh
 a6plus
 asthh
+cmndohh
 d12power
 d9_500
 denv150
@@ -36299,6 +36302,7 @@ goretropu12
 goretropu13
 gtct885
 h12p1000
+hema200
 hkb502
 hkb502a
 jl1810gr
@@ -36306,6 +36310,7 @@ jl2050
 jl2350
 jl2377
 jl2950
+jungle140
 lexi30
 lpgm240
 lxcap
@@ -36345,18 +36350,22 @@ mc_110cb
 mc_138cb
 mc_89in1
 mc_cb280
+miniso256
 mog_m320
 myarccn
 nesvt270
 nubsupmf
 orb240
 otrail
+pacarchh
 pactin
 pixel246
 rbbrite
 rd5_240
+rd5_240a
 red5mam
 retro620
+rs8_260
 rsps300
 rtvgc300
 rtvgc300cr
@@ -36381,10 +36390,13 @@ urban240
 vibes240
 vibes240a
 vibes240e
+vt248in1
+vt333in1
 zl383
 zonefusn
 
 @source:nintendo/nes_vt42xx.cpp
+2pready
 bittboy
 bl339
 fapocket
@@ -36406,6 +36418,7 @@ mc_9x6ss
 mc_hh210
 retro400
 rfcp168
+rs1_152
 wol260
 
 @source:nintendo/nss.cpp
@@ -36624,6 +36637,7 @@ wrecking
 110dance
 anpncpc
 anpnvt12
+cmpkt30
 cmpmx10
 cmpmx11
 dance555
@@ -36638,6 +36652,7 @@ intact89
 intg5410
 itvg48
 lxts3
+maxips60
 miwi2_16
 miwi2_7
 njp60in1
@@ -37932,10 +37947,13 @@ so4saw2
 zito4dps
 
 @source:pc/pcipc_via.cpp
+5via77
 ct6vta2
 ga6vx
 hot579
 ls5amvp3
+nmc5vm5
+p5mvp3
 pcm573
 zidabx98
 
@@ -41352,7 +41370,9 @@ twinktmb
 
 @source:sega/megadriv_firecore.cpp
 atgame40
+atgmd
 bfmk
+boyup2p
 dcat16
 mahg156
 matet
@@ -41372,9 +41392,15 @@ mysinv
 mysinva
 pxp3
 pxp3a
+pxp3b
+pxp3c
+pxp3d
+pxp3e
 reactmd
 sarc110
 sarc110a
+sf2mdhh
+y519
 
 @source:sega/megadriv_rad.cpp
 banmrid
@@ -41397,6 +41423,7 @@ rad_ssoc
 @source:sega/megadriv_unksoc.cpp
 dgunl3227
 dgunl3227a
+pxp3_51
 ra145
 
 @source:sega/megadriv_sunmix.cpp
@@ -42783,6 +42810,7 @@ pclub2wb
 pclubnbc
 pclubol
 pclubor
+pclubpar
 pclubpok
 pclubsc5
 pclubsc6
@@ -45004,6 +45032,7 @@ cjdn
 cjlddz
 cjsjh
 cmx
+hbwang
 hilice
 mjxy2
 
@@ -45859,16 +45888,17 @@ tisub
 tisuba
 tisubb
 trsocean
-trsoceana
 victor21
 victor5
 victor5a
 victor6
 victor6a
 victor6b
+wtrnympha
 
 @source:subsino/subsino_kr_h8.cpp
 coolbi
+formosa
 modcart
 
 @source:subsino/subsino2.cpp
@@ -48299,7 +48329,17 @@ dgun3944
 lxcymls
 lxcympp
 lxcymsm
+lxcymsw
+lxcymts
 lxcyrace
+lxpcfzsp
+lxpcit
+lxpcku
+lxpcsw
+lxpcswge
+lxpcswit
+lxpcswsp
+red5_150
 starbuck
 
 @source:tvgames/elan_eu3a05.cpp
@@ -48337,6 +48377,7 @@ teentit
 tsbuzz
 
 @source:tvgames/generalplus_gp327902.cpp
+atsoncam
 chikawac
 dswitch
 fairicam
@@ -48358,6 +48399,7 @@ mobigoukb
 
 @source:tvgames/generalplus_gpl16250_mobigo2.cpp
 mobigo2
+mobigo2a
 mobigo2g
 
 @source:tvgames/generalplus_gpl16250_nand.cpp
@@ -48452,6 +48494,7 @@ banpear
 chiikpc
 dinopc
 disbestf
+disjwlpd
 displpc
 dmnslayg
 doraet17
@@ -48480,6 +48523,7 @@ spicanot
 sumikpc
 sumikpcp
 sumipc21
+sumtch
 tmydistb
 zippity
 zippityuk
@@ -48514,6 +48558,7 @@ myaatari
 galghdmi
 pachdmi
 tetrhdmi
+tetrhdmia
 
 @source:tvgames/pubint_storyreader.cpp
 pi_stry
@@ -48789,6 +48834,7 @@ sentx6pd
 @source:tvgames/spg2xx_senca.cpp
 cdlyoko
 dnv200fs
+fs180
 m505neo
 m521neo
 movesyst
@@ -50495,6 +50541,18 @@ cannballv
 magix
 magixb
 rocktris
+
+@source:yuvo/joystand.cpp
+joystand
+x180
+x180ii
+
+@source:yuvo/yuvo_kl5c80.cpp
+tetras
+
+@source:yuvo/yuvomz80.cpp
+hexaprs
+hexaprsz
 
 @source:zaccaria/galaxia.cpp
 astrowar
